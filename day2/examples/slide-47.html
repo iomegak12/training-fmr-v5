@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 47: Techniques that reduce hallucination · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-46.html">&larr; Slide 46</a><a href="index.html">All examples</a><a href="slide-52.html">Slide 52 &rarr;</a></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 5: Multi-Surface Prompting &amp; Impact Analysis · Slide 47</div><h1>Techniques that reduce hallucination</h1><p class="point">Ask for the quote before the answer, cite the document, give an exact &quot;not found&quot; phrase and label inferences, then verify in a second pass.</p><p class="scenario">A team asks questions about the SIP Top-up project documents (Lab 23 material, trimmed). Two of the four questions have no answer in the documents, and one needs a step of reasoning.</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">A naive question-and-answer prompt</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">Answer these questions about the SIP Top-up project.
+
+&lt;document id=&quot;REQ-SIP-07&quot;&gt;
+R3  The cap (maximum instalment) is OPTIONAL. When the cap is reached, top-ups stop and the SIP continues at the cap.
+R5  If the new instalment would exceed INR 1,00,000 and the SIP uses UPI AutoPay, the top-up is skipped unless a NACH mandate is active 10 days before the top-up date. The investor is notified.
+&lt;/document&gt;
+
+&lt;document id=&quot;BRD-CI-2026-14 part 2&quot;&gt;
+FR-17 Pause is not available for SIPs in CTSF (ELSS) in this release. [OPEN QUESTION Q3: confirm with Compliance]
+&lt;/document&gt;
+
+&lt;document id=&quot;DES-SIP-07&quot;&gt;
+DES-SIP-07: SIP Top-up, technical design v0.4 (author: platform team)
+POST /api/v2/sips/{sipId}/topup
+  Body: { &quot;frequency&quot;: &quot;YEARLY&quot; | &quot;HALF_YEARLY&quot;, &quot;type&quot;: &quot;PERCENT&quot; | &quot;FIXED&quot;, &quot;value&quot;: number,
+          &quot;capAmount&quot;: number }       // required, must be &gt; current instalment
+  Responses: 201 Created, 400 Validation error, 409 SIP not active
+Processing: a nightly job (TopUpScheduler, 01:00 IST) finds SIPs whose next_topup_date is today
+and calls SipTopUpService.applyTopUp().
+&lt;/document&gt;
+
+Questions:
+Q1. What HTTP status does the API return if capAmount is lower than the current instalment?
+Q2. Which team owns the TopUpScheduler job, and who is on call for it?
+Q3. What is the retry policy if the investor notification in R5 fails to send?
+Q4. Is SIP Pause allowed for ELSS (CTSF) SIPs?</pre><div class="note"><b>What goes wrong</b>Every question gets a confident answer. Q1 may come back as &quot;422 Unprocessable Entity&quot;, Q2 as &quot;the platform team owns it and is on call&quot;, Q3 as &quot;3 retries with exponential backoff&quot;, and Q4 as a plain &quot;No&quot; that hides the open question. None of these shows its evidence, so the invented ones look exactly like the real ones.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">Quote first, cite, &quot;not found&quot;, mark inferences</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">You answer questions strictly from the documents provided. You are evaluated on accuracy, not helpfulness.
+For each question:
+1. Evidence: quote the exact sentence(s) that answer it, with the document ID. If there are none, write &quot;No evidence&quot;.
+2. Answer: based only on the evidence.
+   - If there is no evidence, the answer is exactly: NOT FOUND IN DOCUMENTS.
+   - If the answer needs a step of reasoning beyond the quote, start it with &quot;Inference:&quot; and explain the step.
+3. Confidence: High (stated), Medium (inferred) or None (not found).
+Never use general knowledge about APIs, banks or software teams to fill a gap.
+
+&lt;document id=&quot;REQ-SIP-07&quot;&gt;
+R3  The cap (maximum instalment) is OPTIONAL. When the cap is reached, top-ups stop and the SIP continues at the cap.
+R5  If the new instalment would exceed INR 1,00,000 and the SIP uses UPI AutoPay, the top-up is skipped unless a NACH mandate is active 10 days before the top-up date. The investor is notified.
+&lt;/document&gt;
+
+&lt;document id=&quot;BRD-CI-2026-14 part 2&quot;&gt;
+FR-17 Pause is not available for SIPs in CTSF (ELSS) in this release. [OPEN QUESTION Q3: confirm with Compliance]
+&lt;/document&gt;
+
+&lt;document id=&quot;DES-SIP-07&quot;&gt;
+DES-SIP-07: SIP Top-up, technical design v0.4 (author: platform team)
+POST /api/v2/sips/{sipId}/topup
+  Body: { &quot;frequency&quot;: &quot;YEARLY&quot; | &quot;HALF_YEARLY&quot;, &quot;type&quot;: &quot;PERCENT&quot; | &quot;FIXED&quot;, &quot;value&quot;: number,
+          &quot;capAmount&quot;: number }       // required, must be &gt; current instalment
+  Responses: 201 Created, 400 Validation error, 409 SIP not active
+Processing: a nightly job (TopUpScheduler, 01:00 IST) finds SIPs whose next_topup_date is today
+and calls SipTopUpService.applyTopUp().
+&lt;/document&gt;
+
+Questions:
+Q1. What HTTP status does the API return if capAmount is lower than the current instalment?
+Q2. Which team owns the TopUpScheduler job, and who is on call for it?
+Q3. What is the retry policy if the investor notification in R5 fails to send?
+Q4. Is SIP Pause allowed for ELSS (CTSF) SIPs?</pre><div class="note"><b>Why it works</b>The evidence comes before the answer, so the answer is anchored to a quote or to its absence. The fixed phrase makes &quot;I don&#x27;t know&quot; easy to say and easy to count, and the Inference label separates the 400 conclusion, which is reasoned from two lines, from a stated fact.</div></section></div><div class="stack"><section class="card extra"><div class="head"><div><span class="tag">Verify</span><span class="label">Second pass: check each claim in the naive answers</span></div><button class="copy" type="button" data-target="extra0" aria-label="Copy Verify text">Copy</button></div><pre id="extra0">You are a fact checker. Below are documents and answers written by someone else.
+For every claim in the answers, decide: SUPPORTED (quote the evidence), NOT SUPPORTED (no evidence in the documents), or CONTRADICTED (quote the conflicting evidence).
+Then give each answer an overall verdict: Correct, Partly correct, or Unsupported.
+
+&lt;document id=&quot;REQ-SIP-07&quot;&gt;
+R3  The cap (maximum instalment) is OPTIONAL. When the cap is reached, top-ups stop and the SIP continues at the cap.
+R5  If the new instalment would exceed INR 1,00,000 and the SIP uses UPI AutoPay, the top-up is skipped unless a NACH mandate is active 10 days before the top-up date. The investor is notified.
+&lt;/document&gt;
+
+&lt;document id=&quot;BRD-CI-2026-14 part 2&quot;&gt;
+FR-17 Pause is not available for SIPs in CTSF (ELSS) in this release. [OPEN QUESTION Q3: confirm with Compliance]
+&lt;/document&gt;
+
+&lt;document id=&quot;DES-SIP-07&quot;&gt;
+DES-SIP-07: SIP Top-up, technical design v0.4 (author: platform team)
+POST /api/v2/sips/{sipId}/topup
+  Body: { &quot;frequency&quot;: &quot;YEARLY&quot; | &quot;HALF_YEARLY&quot;, &quot;type&quot;: &quot;PERCENT&quot; | &quot;FIXED&quot;, &quot;value&quot;: number,
+          &quot;capAmount&quot;: number }       // required, must be &gt; current instalment
+  Responses: 201 Created, 400 Validation error, 409 SIP not active
+Processing: a nightly job (TopUpScheduler, 01:00 IST) finds SIPs whose next_topup_date is today
+and calls SipTopUpService.applyTopUp().
+&lt;/document&gt;
+
+&lt;answers&gt;
+A1. The API returns 422 Unprocessable Entity.
+A2. The platform team owns TopUpScheduler and is on call for it.
+A3. The notification is retried 3 times with exponential backoff.
+A4. No. SIP Pause is not available for ELSS (CTSF) SIPs.
+&lt;/answers&gt;</pre><div class="note"><b>Note</b>Run this in a fresh chat. A1 to A3 should come back NOT SUPPORTED (Unsupported), and A4 Partly correct, because it hides the open question. In an application, code would hold back any answer with an unsupported claim.</div></section><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">Q1. Evidence: DES-SIP-07 &quot;capAmount ... required, must be &gt; current instalment&quot;; &quot;Responses: 201 Created, 400 Validation error, 409 SIP not active&quot;.
+    Answer: Inference: 400 Validation error, because a cap below the instalment breaks a stated validation rule and 400 is the listed validation response. Confidence: Medium.
+Q2. Evidence: No evidence (DES-SIP-07 names its author, &quot;platform team&quot;, but not an owner or on-call).
+    Answer: NOT FOUND IN DOCUMENTS. Confidence: None.
+Q3. Evidence: No evidence (R5 says only &quot;The investor is notified.&quot;).
+    Answer: NOT FOUND IN DOCUMENTS. Confidence: None.
+Q4. Evidence: BRD-CI-2026-14 part 2, FR-17 &quot;Pause is not available for SIPs in CTSF (ELSS) in this release. [OPEN QUESTION Q3: confirm with Compliance]&quot;.
+    Answer: Not in this release, but this is an open question awaiting Compliance. Confidence: High.</pre></section></div><p class="try"><b>Try it:</b> Run the Before prompt on gpt-4.1-mini and count the invented answers. Then run the After prompt on the same model, and finally paste the Verify prompt into a new chat.</p><p class="seealso">See also: <a href="slide-46.html">Slide 46: Why hallucination grows across surfaces</a>, <a href="slide-52.html">Slide 52: How RAG works</a></p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-46.html">&larr; Slide 46</a><a href="index.html">All examples</a><a href="slide-52.html">Slide 52 &rarr;</a></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>

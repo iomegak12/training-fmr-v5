@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 44: Impact analysis across surfaces · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-43.html">&larr; Slide 43</a><a href="index.html">All examples</a><a href="slide-45.html">Slide 45 &rarr;</a></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 5: Multi-Surface Prompting &amp; Impact Analysis · Slide 44</div><h1>Impact analysis across surfaces</h1><p class="point">Split the change request first, then trace, assess and plan each change separately, with an output you can check at every step.</p><p class="scenario">Product has raised change request CR-1182 for the SIP Top-up and Pause release (Lab 22 material, trimmed). An architect must tell the change board what it affects.</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">One open question</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">What is the impact of CR-1182?
+
+&lt;change_request id=&quot;CR-1182&quot;&gt;
+CR-1182 (raised by Product, 9 December 2026)
+1. Add a 25% option to percentage top-ups (in addition to 5, 10, 15 and 20).
+2. Allow SIP Pause twice in any rolling 12-month period (instead of once), with a maximum of 3 instalments per pause (instead of 6).
+3. Extend Top-up to quarterly SIPs.
+Target: same release as BRD-CI-2026-14 (15 February 2027).
+&lt;/change_request&gt;
+
+&lt;surface type=&quot;requirements&quot; id=&quot;BRD-CI-2026-14&quot;&gt;
+3. Out of scope: Top-up and Pause for quarterly SIPs in this release.
+FR-1  An investor can add a Top-up to any active monthly SIP, or choose it at SIP registration.
+FR-3  Top-up type: fixed amount (minimum INR 500, multiples of INR 100) or percentage (5, 10, 15 or 20).
+FR-8  The app shows a projected instalment schedule for the next 10 years before the investor confirms.
+FR-10 An investor can pause an active monthly SIP for 1 to 6 consecutive instalments.
+FR-12 A SIP can be paused at most once in any rolling 12-month period.
+D-2   Registrar (RTA) file format must carry a &quot;paused&quot; flag. The RTA needs 6 weeks of development and testing.
+Release plan: target 15 February 2027. Beta for 2% of investors from 1 February 2027.
+&lt;/surface&gt;
+
+&lt;surface type=&quot;design&quot; id=&quot;DES-SIP-07&quot; version=&quot;0.4&quot;&gt;
+&quot;value&quot;: number   // percent: 5, 10, 15, 20, 25; fixed: &gt;= 500
+&quot;frequency&quot;: &quot;YEARLY&quot; | &quot;HALF_YEARLY&quot;
+&lt;/surface&gt;
+
+&lt;surface type=&quot;code&quot; file=&quot;SipTopUpService.java&quot;&gt;
+topUp.setNextTopUpDate(topUp.getNextTopUpDate().plusMonths(topUp.intervalMonths()));
+&lt;/surface&gt;
+
+&lt;context type=&quot;earlier decision&quot; source=&quot;design workshop, SIP Pause&quot;&gt;
+Operations proposed allowing pause twice a year. Risk required once in any rolling 12 months. Risk&#x27;s position was accepted.
+&lt;/context&gt;</pre><div class="note"><b>What goes wrong</b>The answer is one blended essay about &quot;the change&quot;. The three changes have very different impacts, but they are discussed together, few elements are cited by ID, and there is no risk, no confidence and no order of work, so the board cannot act on it.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">Identify, Trace, Assess, Plan</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">You are a solution architect doing change impact analysis. Use only the material below.
+Work in four steps and show each one:
+1. Identify: list each distinct change in CR-1182 (C1, C2, ...).
+2. Trace: for each change, list every element it touches, by ID (FR-, D-, field or method name), with a short quote.
+3. Assess: for each touch point, give the change needed, Risk (High/Medium/Low) and Confidence (High/Medium/Low). For Low confidence, say what is missing.
+4. Plan: order the work, and name who must sign off and any conflict that blocks a change.
+
+&lt;change_request id=&quot;CR-1182&quot;&gt;
+CR-1182 (raised by Product, 9 December 2026)
+1. Add a 25% option to percentage top-ups (in addition to 5, 10, 15 and 20).
+2. Allow SIP Pause twice in any rolling 12-month period (instead of once), with a maximum of 3 instalments per pause (instead of 6).
+3. Extend Top-up to quarterly SIPs.
+Target: same release as BRD-CI-2026-14 (15 February 2027).
+&lt;/change_request&gt;
+
+&lt;surface type=&quot;requirements&quot; id=&quot;BRD-CI-2026-14&quot;&gt;
+3. Out of scope: Top-up and Pause for quarterly SIPs in this release.
+FR-1  An investor can add a Top-up to any active monthly SIP, or choose it at SIP registration.
+FR-3  Top-up type: fixed amount (minimum INR 500, multiples of INR 100) or percentage (5, 10, 15 or 20).
+FR-8  The app shows a projected instalment schedule for the next 10 years before the investor confirms.
+FR-10 An investor can pause an active monthly SIP for 1 to 6 consecutive instalments.
+FR-12 A SIP can be paused at most once in any rolling 12-month period.
+D-2   Registrar (RTA) file format must carry a &quot;paused&quot; flag. The RTA needs 6 weeks of development and testing.
+Release plan: target 15 February 2027. Beta for 2% of investors from 1 February 2027.
+&lt;/surface&gt;
+
+&lt;surface type=&quot;design&quot; id=&quot;DES-SIP-07&quot; version=&quot;0.4&quot;&gt;
+&quot;value&quot;: number   // percent: 5, 10, 15, 20, 25; fixed: &gt;= 500
+&quot;frequency&quot;: &quot;YEARLY&quot; | &quot;HALF_YEARLY&quot;
+&lt;/surface&gt;
+
+&lt;surface type=&quot;code&quot; file=&quot;SipTopUpService.java&quot;&gt;
+topUp.setNextTopUpDate(topUp.getNextTopUpDate().plusMonths(topUp.intervalMonths()));
+&lt;/surface&gt;
+
+&lt;context type=&quot;earlier decision&quot; source=&quot;design workshop, SIP Pause&quot;&gt;
+Operations proposed allowing pause twice a year. Risk required once in any rolling 12 months. Risk&#x27;s position was accepted.
+&lt;/context&gt;
+
+Now perform steps 1 to 4 for CR-1182.</pre><div class="note"><b>Why it works</b>Each step has its own output: a change list, touch points, an impact table and a work plan. Because the changes are separated first, each one gets its own trace and its own risk, and every claim is tied to an ID you can look up.</div></section></div><div class="stack"><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">1. Identify
+C1 25% top-up option. C2 Pause twice in 12 months, max 3 instalments. C3 Top-up for quarterly SIPs.
+
+2. Trace
+C1: FR-3 (&quot;5, 10, 15 or 20&quot;); DES-SIP-07 value (already lists 25); FR-8 projected schedule.
+C2: FR-10 (&quot;1 to 6&quot;); FR-12 (&quot;at most once&quot;); earlier Risk decision; D-2 test scope.
+C3: FR-1 (&quot;monthly SIP&quot;); Out of scope (&quot;quarterly SIPs in this release&quot;); DES frequency; intervalMonths().
+
+3. Assess
+C1 FR-3: add 25 | Low risk | High confidence. DES-SIP-07: confirm 25 was intended | Low | High.
+C2 FR-12: change to twice | High risk | High confidence (reverses Risk&#x27;s decision).
+C3 intervalMonths(): quarterly interval logic | High risk | Low confidence (method not shown).
+
+4. Plan
+Do C1 now (Product sign-off). Take C2 back to Risk before any build. Defer C3: it conflicts with the out-of-scope list, and D-2&#x27;s 6 weeks already make the 1 February 2027 beta tight.</pre></section></div><p class="try"><b>Try it:</b> Paste both prompts into Chatbox and compare: in the Before answer, can you tell which change carries the highest risk? In the After answer, check that each change has its own rows.</p><p class="seealso">See also: <a href="slide-45.html">Slide 45: What impact analysis must make visible</a></p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-43.html">&larr; Slide 43</a><a href="index.html">All examples</a><a href="slide-45.html">Slide 45 &rarr;</a></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>

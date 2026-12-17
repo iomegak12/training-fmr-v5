@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 42: Multi-surface prompting: structure the inputs · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-41.html">&larr; Slide 41</a><a href="index.html">All examples</a><a href="slide-43.html">Slide 43 &rarr;</a></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 5: Multi-Surface Prompting &amp; Impact Analysis · Slide 42</div><h1>Multi-surface prompting: structure the inputs</h1><p class="point">Label each surface, name the source of truth, and demand a quote from each side, with &quot;not determinable&quot; as an allowed answer.</p><p class="scenario">The Contoso Invest integration team maps instalments to a fictional registrar, Fabrikam RTA. They want to check Fabrikam&#x27;s API specification against their own mapping code before go-live.</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">&quot;compare and list differences&quot;</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">Compare the spec and the code and list differences.
+
+POST /v2/instalments
+Request fields:
+  folioNo         string, 10 characters
+  schemeCode      string
+  amountPaise     integer, amount in paise (INR 1 = 100 paise)
+  instalmentDate  string, format YYYY-MM-DD
+  clientRef       string, your unique reference
+Response fields:
+  rtaRef          string, our reference for the instalment
+  clientRef       string, echoed from the request
+  status          &quot;ACCEPTED&quot; | &quot;REJECTED&quot;
+  reasonCode      string, present only when status is REJECTED
+
+public class FabrikamInstalmentMapper {
+    public Map&lt;String, Object&gt; toRequest(Instalment i) {
+        Map&lt;String, Object&gt; body = new HashMap&lt;&gt;();
+        body.put(&quot;folioNumber&quot;, i.getFolio());
+        body.put(&quot;schemeCode&quot;, i.getSchemeCode());
+        body.put(&quot;amountPaise&quot;, i.getAmount());   // getAmount() returns BigDecimal rupees
+        body.put(&quot;instalmentDate&quot;, DateUtil.toPartnerFormat(i.getDate()));
+        body.put(&quot;clientRef&quot;, i.getId());
+        return body;
+    }
+    public InstalmentResult fromResponse(Map&lt;String, Object&gt; r) {
+        InstalmentResult res = new InstalmentResult();
+        res.setPartnerRef((String) r.get(&quot;clientRef&quot;));
+        res.setAccepted(&quot;SUCCESS&quot;.equals(r.get(&quot;status&quot;)));
+        res.setReason((String) r.get(&quot;reasonCode&quot;));
+        return res;
+    }
+}</pre><div class="note"><b>What goes wrong</b>With no boundaries, the model mixes up the request and response field lists: clientRef appears in both, so it may flag the request side as wrong. It guesses what DateUtil.toPartnerFormat returns, and pads the list with style comments. Nothing can be checked quickly.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">Labelled surfaces, quote table, &quot;not determinable&quot;</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">You compare a partner API specification with our mapping code.
+Rules:
+- The specification is the source of truth for field names, units and formats.
+- Quote both sides exactly. If you cannot quote it, do not claim it.
+- If the code calls something that is not shown, the status is &quot;Not determinable from the material&quot;.
+
+&lt;surface type=&quot;api-spec&quot; id=&quot;FAB-RTA-API&quot; version=&quot;2.3&quot;&gt;
+POST /v2/instalments
+Request fields:
+  folioNo         string, 10 characters
+  schemeCode      string
+  amountPaise     integer, amount in paise (INR 1 = 100 paise)
+  instalmentDate  string, format YYYY-MM-DD
+  clientRef       string, your unique reference
+Response fields:
+  rtaRef          string, our reference for the instalment
+  clientRef       string, echoed from the request
+  status          &quot;ACCEPTED&quot; | &quot;REJECTED&quot;
+  reasonCode      string, present only when status is REJECTED
+&lt;/surface&gt;
+
+&lt;surface type=&quot;code&quot; file=&quot;FabrikamInstalmentMapper.java&quot; version=&quot;main@4f2c1&quot;&gt;
+public class FabrikamInstalmentMapper {
+    public Map&lt;String, Object&gt; toRequest(Instalment i) {
+        Map&lt;String, Object&gt; body = new HashMap&lt;&gt;();
+        body.put(&quot;folioNumber&quot;, i.getFolio());
+        body.put(&quot;schemeCode&quot;, i.getSchemeCode());
+        body.put(&quot;amountPaise&quot;, i.getAmount());   // getAmount() returns BigDecimal rupees
+        body.put(&quot;instalmentDate&quot;, DateUtil.toPartnerFormat(i.getDate()));
+        body.put(&quot;clientRef&quot;, i.getId());
+        return body;
+    }
+    public InstalmentResult fromResponse(Map&lt;String, Object&gt; r) {
+        InstalmentResult res = new InstalmentResult();
+        res.setPartnerRef((String) r.get(&quot;clientRef&quot;));
+        res.setAccepted(&quot;SUCCESS&quot;.equals(r.get(&quot;status&quot;)));
+        res.setReason((String) r.get(&quot;reasonCode&quot;));
+        return res;
+    }
+}
+&lt;/surface&gt;
+
+Task: one row per spec field, request and response separately:
+| Field | Direction | Spec quote | Code quote | Status |
+Status: Match, Mismatch, Missing in code, or Not determinable from the material.</pre><div class="note"><b>Why it works</b>Each surface has a type, an ID and a version, and the direction column keeps request and response fields apart. Every row needs two quotes, and the model has a legal way to say it cannot tell, so it stops guessing about the helper method that is not shown.</div></section></div><div class="stack"><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">| Field | Direction | Spec quote | Code quote | Status |
+| folioNo | Request | &quot;folioNo string, 10 characters&quot; | body.put(&quot;folioNumber&quot;, ...) | Mismatch (wrong name) |
+| schemeCode | Request | &quot;schemeCode string&quot; | body.put(&quot;schemeCode&quot;, ...) | Match |
+| amountPaise | Request | &quot;amount in paise (INR 1 = 100 paise)&quot; | i.getAmount() // &quot;BigDecimal rupees&quot; | Mismatch (100 times too small, not an integer) |
+| instalmentDate | Request | &quot;format YYYY-MM-DD&quot; | DateUtil.toPartnerFormat(...) | Not determinable from the material |
+| clientRef | Request | &quot;your unique reference&quot; | body.put(&quot;clientRef&quot;, i.getId()) | Match |
+| rtaRef | Response | &quot;our reference for the instalment&quot; | never read; setPartnerRef uses r.get(&quot;clientRef&quot;) | Mismatch |
+| clientRef | Response | &quot;echoed from the request&quot; | setPartnerRef((String) r.get(&quot;clientRef&quot;)) | Mismatch (stored as partner reference) |
+| status | Response | &quot;ACCEPTED&quot; or &quot;REJECTED&quot; | &quot;SUCCESS&quot;.equals(...) | Mismatch (every instalment read as rejected) |
+| reasonCode | Response | &quot;present only when status is REJECTED&quot; | setReason(... &quot;reasonCode&quot;) | Match |</pre></section></div><p class="try"><b>Try it:</b> Run the Before prompt and count how many differences you could verify in under ten seconds each. Then run the After prompt and do the same.</p><p class="seealso">See also: <a href="slide-30.html">Slide 30: Placement and labelling</a>, <a href="slide-43.html">Slide 43: Output format: the traceability matrix</a></p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-41.html">&larr; Slide 41</a><a href="index.html">All examples</a><a href="slide-43.html">Slide 43 &rarr;</a></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>

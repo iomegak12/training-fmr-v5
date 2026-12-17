@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 36: The map-reduce pattern · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-35.html">&larr; Slide 35</a><a href="index.html">All examples</a><a href="slide-37.html">Slide 37 &rarr;</a></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 4: Context Engineering · Slide 36</div><h1>The map-reduce pattern</h1><p class="point">Run the same map prompt on every part with a fixed structure and IDs kept, so the reduce step can connect facts that no single part contains.</p><p class="scenario">A delivery lead must decide whether the 15 February 2027 release of SIP Top-up and SIP Pause is realistic. The requirements document BRD-CI-2026-14 comes in three parts (Lab 20).</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">One pass over everything</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">Here is our requirements document in three parts. Read all three parts and tell me if the release date holds.
+
+PART 1
+BRD-CI-2026-14: SIP Top-up and SIP Pause in the Contoso Invest app. Version 0.9 (draft for review).
+G1. Let investors add an automatic yearly or half-yearly increase (Top-up) to a monthly SIP.
+G2. Let investors pause a monthly SIP for a short period without cancelling it.
+G3. Reduce SIP cancellations by 15% within six months of launch.
+Out of scope: quarterly SIPs in this release; the distributor channel.
+
+PART 2
+FR-3  Top-up type: fixed amount (minimum INR 500, multiples of INR 100) or percentage (5, 10, 15 or 20).
+FR-5  Percentage top-ups are rounded UP to the nearest INR 10.
+FR-7  If a top-up takes the instalment above INR 1,00,000 and the SIP uses UPI AutoPay, the investor must register a NACH mandate.
+FR-10 An investor can pause an active monthly SIP for 1 to 6 consecutive instalments.
+FR-11 The pause request must be received at least 10 calendar days before the first paused instalment.
+FR-17 Pause is not available for SIPs in CTSF (ELSS) in this release. [OPEN QUESTION Q3: confirm with Compliance]
+
+PART 3
+NFR-1 Top-up and Pause screens load in under 2 seconds (95th percentile, 4G).
+D-1  Mandate service must expose the active mandate type and limit for a SIP (needed for FR-7).
+D-2  Registrar (RTA) file format must carry a &quot;paused&quot; flag. The RTA says this needs 6 weeks of development and testing.
+D-3  Notification service templates for six new messages.
+Q3   Is Pause allowed for ELSS (CTSF) SIPs? Compliance must confirm.
+Release plan: target release 15 February 2027. Top-up and Pause ship together. Beta for 2% of investors from 1 February 2027.</pre><div class="note"><b>What goes wrong</b>One free-form pass gives a general impression (&quot;mostly realistic, with some dependencies to watch&quot;). Nothing forces it to keep IDs or show where a claim came from, and it often counts D-2&#x27;s six weeks back from 15 February instead of from the 1 February beta. With the full Lab 20 document the effect is stronger.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">The map prompt, the same for every part (shown with Part 3)</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">You extract facts from ONE PART of a business requirements document. Other parts are processed separately, so do not assume anything about them.
+
+Extract into exactly these sections. Keep every ID (FR-, NFR-, D-, Q-, G-, R-) and every number exactly as written. Write &quot;None in this part&quot; for an empty section.
+1. Goals and success measures
+2. Scope and out-of-scope items
+3. Requirements (ID: one-line summary)
+4. Numbers, limits and dates (value: meaning, with the ID)
+5. Dependencies (ID: what, who, lead time)
+6. Open questions (ID: question, proposed answer if any)
+7. Risks you can see in THIS part only (one line each, with the IDs involved)
+
+Do not summarise in prose. Do not add facts that are not in the text.
+
+Document part 3 of 3:
+
+7. Non-functional requirements
+NFR-1 Top-up and Pause screens must load in under 2 seconds at the 95th percentile on a 4G connection.
+NFR-2 All requests must be confirmed by email and SMS within 1 business day.
+NFR-3 Every request and change must be written to the audit log with user, channel, timestamp and before/after values.
+
+9. Dependencies
+D-1  Mandate service must expose the active mandate type and limit for a SIP (needed for FR-7).
+D-2  Registrar (RTA) file format must carry a &quot;paused&quot; flag, so that paused instalments are not presented to the bank.
+     The RTA has said this needs 6 weeks of development and testing on their side.
+D-3  Notification service templates for six new messages.
+
+10. Open questions
+Q1  Should fixed-amount top-ups also be rounded? (Proposed: no, they are already multiples of INR 100.)
+Q3  Is Pause allowed for ELSS (CTSF) SIPs? Each instalment has its own lock-in, so Compliance must confirm.
+Q4  What happens to a Pause if the SIP is cancelled during the pause? (Proposed: the pause ends with the SIP.)
+
+11. Release plan
+Target release: 15 February 2027. Top-up and Pause ship together. Beta for 2% of investors from 1 February 2027.</pre><div class="note"><b>Why it works</b>Every part goes through the same seven sections, so the extracts can be compared. IDs and numbers are kept exactly, which lets the reduce step join D-2 in Part 3 to FR-17 in Part 2. &quot;Do not assume anything about other parts&quot; stops the model from filling gaps with guesses. Run Parts 1 and 2 through the same prompt, each in a new chat.</div></section></div><div class="stack"><section class="card extra"><div class="head"><div><span class="tag">Reduce</span><span class="label">New chat: combine the three extracts and answer the question</span></div><button class="copy" type="button" data-target="extra0" aria-label="Copy Reduce text">Copy</button></div><pre id="extra0">You are a delivery lead. Below are structured extracts from the three parts of BRD-CI-2026-14 (SIP Top-up and SIP Pause). Each extract was produced independently.
+
+&lt;extract part=&quot;1&quot;&gt;
+Goals: G1 Top-up for monthly SIPs; G2 Pause for monthly SIPs; G3 cancellations -15% within 6 months; G4 related calls -40% within 3 months.
+Out of scope: weekly/daily SIPs; quarterly SIPs this release; STP/SWP; distributor channel.
+Dependencies, open questions: None in this part.
+&lt;/extract&gt;
+
+&lt;extract part=&quot;2&quot;&gt;
+Requirements: FR-1 to FR-9 Top-up; FR-10 to FR-17 Pause.
+Numbers: FR-3 min INR 500, multiples of INR 100; FR-7 above INR 1,00,000 on UPI AutoPay needs NACH, checked 10 days before; FR-10 1 to 6 instalments; FR-11 and FR-16 10 calendar days&#x27; notice; FR-12 once in rolling 12 months.
+Open questions: Q3 (in FR-17): Pause for CTSF (ELSS), confirm with Compliance.
+Risks: FR-7 depends on knowing the mandate type and limit.
+&lt;/extract&gt;
+
+&lt;extract part=&quot;3&quot;&gt;
+Dependencies: D-1 mandate service exposes mandate type and limit (for FR-7); D-2 RTA file &quot;paused&quot; flag, 6 weeks of RTA development and testing; D-3 six notification templates.
+Open questions: Q1 rounding of fixed top-ups (proposed no); Q3 Pause for ELSS (CTSF), Compliance; Q4 pause ends if SIP cancelled (proposed).
+Dates: target release 15 February 2027; beta for 2% from 1 February 2027; Top-up and Pause ship together.
+Risks: D-2 lead time of 6 weeks.
+&lt;/extract&gt;
+
+Question: Is the target release date of 15 February 2027 (beta from 1 February 2027) realistic? What must be resolved first?
+
+Answer format:
+1. Verdict in one sentence (Realistic / At risk / Not realistic) with the main reason.
+2. Blocking items: table with ID, Issue, Why it blocks, Needed by date.
+3. Cross-part connections: risks that only appear when you combine parts (name IDs from different parts).
+4. Recommendations: at most five, in priority order.
+Use only facts from the extracts and cite the IDs. Where you infer, write &quot;Inference:&quot;.</pre><div class="note"><b>Note</b>In Lab 20 you paste your own three extracts. Here they are pre-filled so the prompt runs on its own. The reduce step never sees the original text, so anything the map step did not extract is gone.</div></section><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">1. Goals and success measures: None in this part.
+2. Scope: Top-up and Pause ship together.
+3. Requirements: NFR-1 screens &lt; 2 s at p95 on 4G; NFR-2 email and SMS confirmation within 1 business day; NFR-3 audit log with before/after values.
+4. Numbers, limits and dates: 2 s (NFR-1); 1 business day (NFR-2); 6 weeks RTA work (D-2); 15 February 2027 target release; 1 February 2027 beta for 2% of investors.
+5. Dependencies: D-1 mandate service, mandate type and limit, for FR-7; D-2 RTA &quot;paused&quot; flag, RTA, 6 weeks; D-3 six notification templates.
+6. Open questions: Q1 rounding of fixed top-ups (proposed: no); Q3 Pause for ELSS (CTSF), Compliance to confirm; Q4 pause ends with the SIP (proposed).
+7. Risks in this part: D-2 needs 6 weeks before the 1 February 2027 beta; Q3 still open.</pre></section></div><p class="try"><b>Try it:</b> Run the Before prompt, then the After prompt and the Reduce prompt in separate new chats. Check whether each answer connects D-2 (6 weeks) with the 1 February beta and names Q3 as open.</p><p class="seealso">See also: <a href="slide-35.html">Slide 35: Working with large documents</a></p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-35.html">&larr; Slide 35</a><a href="index.html">All examples</a><a href="slide-37.html">Slide 37 &rarr;</a></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>

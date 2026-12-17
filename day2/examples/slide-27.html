@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 27: Context window management: plan a budget · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-25.html">&larr; Slide 25</a><a href="index.html">All examples</a><a href="slide-28.html">Slide 28 &rarr;</a></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 4: Context Engineering · Slide 27</div><h1>Context window management: plan a budget</h1><p class="point">Give each item in the context a reason to be there; the parent epic is enough background for one story, the whole backlog is not.</p><p class="scenario">A Contoso Invest team generates test scenarios from user stories. Every request carried the full product backlog &quot;for background&quot;, and the cost per run was high.</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">Story plus the whole backlog</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">Generate test scenarios for story ST-214. The full backlog is included for background.
+
+ST-214 SIP Pause
+As an investor, I want to pause my monthly SIP for a few months so that I can take a break without cancelling it.
+AC1 Pause 1 to 6 consecutive instalments.
+AC2 Request at least 10 calendar days before the first paused instalment.
+AC3 At most one pause in any rolling 12 months.
+
+Product backlog:
+ST-180 KYC re-verification every 2 years; block new SIPs if KYC has expired.
+ST-187 STP skip: an investor may skip an STP instalment at most twice a year.
+ST-192 SWP minimum withdrawal INR 1,000; 7 days&#x27; notice to change the amount.
+ST-198 Capital gains statement download as PDF.
+ST-201 SIP Top-up: yearly or half-yearly increase, rounded up to INR 10.
+ST-205 Top-up removal effective from next instalment if requested 10 days before.
+ST-209 Nominee update with OTP verification.
+ST-211 ELSS lock-in shown per instalment on the holdings screen.
+ST-216 Dark mode for the app.
+… (140 more stories)</pre><div class="note"><b>What goes wrong</b>Most of the tokens are unrelated stories, and some look similar. Scenarios start to borrow rules from them, such as testing a second skip &quot;within the year&quot; from the STP story or adding KYC and ELSS checks that ST-214 never asked for.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">Story plus its parent epic only</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">Generate test scenarios for story ST-214. Cover happy path, boundaries and invalid input.
+Use only the story and its parent epic below. Output a table: ID | AC | Scenario | Expected result.
+
+&lt;parent_epic id=&quot;EP-31&quot;&gt;
+SIP Pause: let investors pause a monthly SIP for a short period without cancelling it.
+Out of scope this release: quarterly SIPs.
+&lt;/parent_epic&gt;
+
+&lt;story id=&quot;ST-214&quot;&gt;
+ST-214 SIP Pause
+As an investor, I want to pause my monthly SIP for a few months so that I can take a break without cancelling it.
+AC1 Pause 1 to 6 consecutive instalments.
+AC2 Request at least 10 calendar days before the first paused instalment.
+AC3 At most one pause in any rolling 12 months.
+&lt;/story&gt;</pre><div class="note"><b>Why it works</b>The epic gives the purpose and scope; nothing else in the backlog is needed for this story. The input drops by about 90%, and with no similar rules nearby the scenarios stay on ST-214&#x27;s criteria.</div></section></div><div class="stack"><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">ID | AC | Scenario | Expected result
+TS-01 | AC1 | Pause 1 instalment | Accepted
+TS-02 | AC1 | Pause 6 instalments | Accepted
+TS-03 | AC1 | Pause 7 instalments | Rejected
+TS-04 | AC2 | Request 10 days before | Accepted
+TS-05 | AC2 | Request 9 days before | Rejected
+TS-06 | AC3 | Second pause 11 months after the first | Rejected
+TS-07 | AC3 | Second pause 13 months after the first | Accepted
+TS-08 | Scope | Pause a quarterly SIP | Not offered</pre></section></div><p class="try"><b>Try it:</b> Run both prompts and look for scenarios in the Before answer that come from other stories (STP, KYC, ELSS). Compare the length of the two prompts as well.</p><p class="seealso">See also: <a href="slide-25.html">Slide 25: From prompt engineering to context engineering</a>, <a href="slide-29.html">Slide 29: Context prioritisation: four tests</a>, <a href="slide-37.html">Slide 37: Context engineering anti-patterns</a></p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-25.html">&larr; Slide 25</a><a href="index.html">All examples</a><a href="slide-28.html">Slide 28 &rarr;</a></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>

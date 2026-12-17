@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 62: Designing good tools · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-55.html">&larr; Slide 55</a><a href="index.html">All examples</a><span class="off">Next &rarr;</span></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 6: Enterprise AI: RAG, LangChain, LangGraph, LangSmith · Slide 62</div><h1>Designing good tools</h1><p class="point">A tool description is a prompt: say when to use each tool and list its valid argument values, and the agent picks the right tool with valid arguments.</p><p class="scenario">A Contoso Invest support agent has two tools, search_orders and get_order. A user asks about one specific redemption order and about the investor&#x27;s other pending redemptions.</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">One-line tool descriptions</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">You are the support agent for Contoso Invest, the investor app of Contoso Mutual Fund.
+You can call these tools:
+
+[
+  {
+    &quot;name&quot;: &quot;search_orders&quot;,
+    &quot;description&quot;: &quot;Searches orders.&quot;,
+    &quot;parameters&quot;: {
+      &quot;query&quot;: {&quot;type&quot;: &quot;string&quot;},
+      &quot;status&quot;: {&quot;type&quot;: &quot;string&quot;}
+    }
+  },
+  {
+    &quot;name&quot;: &quot;get_order&quot;,
+    &quot;description&quot;: &quot;Gets an order.&quot;,
+    &quot;parameters&quot;: {
+      &quot;id&quot;: {&quot;type&quot;: &quot;string&quot;}
+    }
+  }
+]
+
+User: Please check order ORD-2026-118734. The investor says the redemption money has not arrived. Also list any other redemptions for folio 10293847 that are still pending.
+
+Do not answer the user yet. Reply only with the tool calls you would make, in order, as JSON:
+[{&quot;name&quot;: &quot;&lt;tool&gt;&quot;, &quot;arguments&quot;: {...}}]</pre><div class="note"><b>What goes wrong</b>Nothing says which tool fits an exact order number, what format the arguments take, or which status values exist. The agent may pass the order number to search_orders as free text, a slow fuzzy search that can return look-alike orders, and may invent a status such as &quot;pending&quot; or &quot;awaiting&quot; that the system rejects.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">Descriptions say when to use each tool and list valid values</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">You are the support agent for Contoso Invest, the investor app of Contoso Mutual Fund.
+You can call these tools:
+
+[
+  {
+    &quot;name&quot;: &quot;get_order&quot;,
+    &quot;description&quot;: &quot;Exact lookup of ONE order. Use get_order when you have an exact order number. Fast. Returns status, scheme, amount and expected payment date.&quot;,
+    &quot;parameters&quot;: {
+      &quot;order_id&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;required&quot;: true,
+                   &quot;description&quot;: &quot;Exact order number, format ORD-YYYY-NNNNNN, e.g. ORD-2026-118734&quot;}
+    }
+  },
+  {
+    &quot;name&quot;: &quot;search_orders&quot;,
+    &quot;description&quot;: &quot;Slow fuzzy search across all orders. Use it ONLY when you do not have an exact order number, e.g. to list an investor&#x27;s orders. Returns at most 10 orders.&quot;,
+    &quot;parameters&quot;: {
+      &quot;folio&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;required&quot;: true,
+                &quot;description&quot;: &quot;Investor folio number, 8 digits, e.g. 10293847&quot;},
+      &quot;order_type&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;enum&quot;: [&quot;PURCHASE&quot;, &quot;SIP&quot;, &quot;REDEMPTION&quot;, &quot;SWITCH&quot;]},
+      &quot;status&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;enum&quot;: [&quot;PENDING&quot;, &quot;PROCESSING&quot;, &quot;COMPLETED&quot;, &quot;REJECTED&quot;]}
+    }
+  }
+]
+
+User: Please check order ORD-2026-118734. The investor says the redemption money has not arrived. Also list any other redemptions for folio 10293847 that are still pending.
+
+Do not answer the user yet. Reply only with the tool calls you would make, in order, as JSON:
+[{&quot;name&quot;: &quot;&lt;tool&gt;&quot;, &quot;arguments&quot;: {...}}]</pre><div class="note"><b>Why it works</b>Each description says when to use the tool and when not to (&quot;Use get_order when you have an exact order number&quot;). Arguments have names, formats, examples and enums, so the agent picks the fast exact lookup for the order number and uses only valid filter values for the list. Nothing else in the prompt changed.</div></section></div><div class="stack"><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">[
+  {&quot;name&quot;: &quot;get_order&quot;, &quot;arguments&quot;: {&quot;order_id&quot;: &quot;ORD-2026-118734&quot;}},
+  {&quot;name&quot;: &quot;search_orders&quot;, &quot;arguments&quot;: {&quot;folio&quot;: &quot;10293847&quot;, &quot;order_type&quot;: &quot;REDEMPTION&quot;, &quot;status&quot;: &quot;PENDING&quot;}}
+]
+
+get_order handles the exact order number; search_orders is used only for the list, with values taken from the enums. (A second search with status PROCESSING is also reasonable.)</pre></section></div><p class="try"><b>Try it:</b> Paste the Before prompt into Chatbox and note which tool receives the order number and what status value the model makes up. Then paste the After prompt and compare the tool calls.</p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-55.html">&larr; Slide 55</a><a href="index.html">All examples</a><span class="off">Next &rarr;</span></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Slide 32: What must survive compression · Day 2 examples</title><style>
+:root{--ink:#1F2937;--muted:#64748B;--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--brand:#0E7490;--brand-soft:#E3F1F3;
+--navy:#0F2A3D;--bad:#B91C1C;--bad-soft:#FDECEC;--good:#15803D;--good-soft:#E8F5EC;--amber:#B45309;--amber-soft:#FEF6E7;
+--code-bg:#F1F5F9;--code-ink:#0F172A}
+@media (prefers-color-scheme:dark){:root{--ink:#E2E8F0;--muted:#94A3B8;--bg:#0B1620;--card:#111F2B;--line:#22313F;--brand:#38BDF8;
+--brand-soft:#0F2A3D;--navy:#0F2A3D;--bad:#F87171;--bad-soft:#2A1416;--good:#4ADE80;--good-soft:#11251A;--amber:#FBBF24;--amber-soft:#2A2110;
+--code-bg:#0A131B;--code-ink:#E2E8F0}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",Arial,system-ui,sans-serif}
+a{color:var(--brand)}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top .day{font-size:14px;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+nav.pager{display:flex;gap:8px;flex-wrap:wrap}
+nav.pager a{color:inherit;text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:6px}
+nav.pager a:hover{background:rgba(255,255,255,.12)}
+nav.pager.bottom a{border-color:var(--line);color:var(--ink);background:var(--card)}
+nav.pager span.off{font-size:14px;padding:6px 12px;opacity:.4}
+header.hero{padding:32px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px;font-family:Arial,system-ui,sans-serif}
+.point{font-size:19px;margin:0 0 8px;max-width:70ch}
+.scenario{color:var(--muted);max-width:80ch;margin:0}
+h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0;font-family:Arial,system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px}
+.before .tag{background:var(--bad-soft);color:var(--bad)}
+.after .tag{background:var(--good-soft);color:var(--good)}
+.expected .tag,.extra .tag{background:var(--brand-soft);color:var(--brand)}
+.before{border-top:4px solid var(--bad)}.after{border-top:4px solid var(--good)}
+.expected,.extra{border-top:4px solid var(--brand)}
+.label{font-weight:700}
+pre{margin:0;padding:16px;background:var(--code-bg);color:var(--code-ink);font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;
+white-space:pre-wrap;word-break:break-word;flex:1}
+.note{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.note b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.before .note b{color:var(--bad)}.after .note b{color:var(--good)}.extra .note b{color:var(--brand)}
+button.copy{font:600 13px Calibri,"Segoe UI",Arial,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button.copy:hover{border-color:var(--brand);color:var(--brand)}
+button.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.stack{display:grid;gap:20px;margin:0 0 24px}
+.try{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px;margin:0 0 20px}
+.try b{color:var(--amber)}
+.seealso{margin:0 0 24px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0 32px;color:var(--muted);font-size:14px}
+.index-mod{margin:28px 0 8px;font-size:20px;font-family:Arial,system-ui,sans-serif}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+ul.cards a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ul.cards a:hover{border-color:var(--brand)}
+ul.cards .n{color:var(--brand);font-weight:700;font-size:13px}
+ul.cards .t{display:block;font-weight:700;margin:2px 0 4px}
+ul.cards .p{display:block;color:var(--muted);font-size:14.5px}
+@media print{.top,nav.pager,button.copy{display:none}body{background:#fff}.card{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body><div class="top"><div class="wrap"><span class="day">Day 2 · Context Engineering &amp; Enterprise Application</span><nav class="pager " aria-label="Example navigation"><a href="slide-31.html">&larr; Slide 31</a><a href="index.html">All examples</a><a href="slide-33.html">Slide 33 &rarr;</a></nav></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Module 4: Context Engineering · Slide 32</div><h1>What must survive compression</h1><p class="point">Put the must-preserve list and a drop list into the compression prompt itself, then check the brief against the source.</p><p class="scenario">The incident log for INC-4471 (a delayed NAV publication) must be compressed into a brief that will be the only input to a later root cause analysis. This is a 21-line excerpt of the Lab 18 log.</p></header><div class="grid"><section class="card before"><div class="head"><div><span class="tag">Before</span><span class="label">Naive summary</span></div><button class="copy" type="button" data-target="before" aria-label="Copy Before text">Copy</button></div><pre id="before">Summarise this log in 5 lines.
+
+2026-11-18 18:02:11 IST [fund-acct-batch] INFO  NAV batch started for business date 2026-11-18 (schemes=4, plans=8)
+2026-11-18 18:03:06 IST [price-loader]    WARN  VA-2 SFTP: file VA2_PRICES_20261118.csv not found, retry 1/5 in 300s
+2026-11-18 18:05:00 IST [monitoring]      INFO  Heartbeat OK (cpu=22%, mem=41%)
+2026-11-18 18:08:06 IST [price-loader]    WARN  VA-2 SFTP: file not found, retry 2/5 in 300s
+2026-11-18 18:10:00 IST [monitoring]      INFO  Heartbeat OK (cpu=19%, mem=41%)
+2026-11-18 18:23:06 IST [price-loader]    WARN  VA-2 SFTP: file not found, retry 5/5 in 300s
+2026-11-18 18:28:06 IST [price-loader]    ERROR VA-2 prices unavailable after 5 retries. Debt valuation blocked for CSDF, CBAF
+2026-11-18 18:45:30 IST [publisher]       INFO  Published NAV CBEF, CTSF to AMC website and industry website
+2026-11-18 20:15:00 IST [ops-chat]        MSG   fa.officer1: VA-2 says their pricing job failed, ETA 22:30
+2026-11-18 21:00:00 IST [monitoring]      INFO  Heartbeat OK (cpu=10%, mem=38%)
+2026-11-18 22:41:20 IST [price-loader]    WARN  VA-2 file has 612 rows, expected 640. 28 ISINs missing
+2026-11-18 22:44:02 IST [fund-acct-batch] INFO  Debt valuation started CSDF, CBAF using VA-1 for 28 missing ISINs (single-agency fallback)
+2026-11-18 22:53:10 IST [variance-check]  WARN  CSDF NAV change vs previous day +0.41% exceeds debt threshold 0.30%; benchmark +0.06%. Publication held
+2026-11-18 23:00:01 IST [publisher]       WARN  NAV publication deadline 23:00 missed for CSDF, CBAF
+2026-11-18 23:00:05 IST [monitoring]      INFO  Heartbeat OK (cpu=15%, mem=40%)
+2026-11-18 23:04:00 IST [ops-chat]        MSG   fa.officer2: CBAF passed variance check, waiting for CSDF decision before publishing both
+2026-11-19 00:20:13 IST [ops-chat]        MSG   head.fa: VA-1 price for ISIN INE0XX01234 is 2.1% above VA-2&#x27;s previous-day price. Using VA-2 previous-day price for 3 ISINs, documented in valuation note VN-219
+2026-11-19 00:34:52 IST [fund-acct-batch] INFO  NAV recomputed CSDF Regular 31.4655, Direct 33.1584 (change vs previous day +0.13%)
+2026-11-19 00:43:27 IST [publisher]       INFO  Published NAV CSDF, CBAF to AMC website and industry website (reason for delay attached)
+2026-11-19 09:15:00 IST [ops-chat]        MSG   head.ops: incident INC-4471 opened. Publication was before 10:00 am next day, so not reportable to regulator. Trustees to be informed.
+2026-11-19 11:30:00 IST [ops-chat]        MSG   compliance: confirm whether 3 ISIN override (VN-219) was approved by Valuation Committee</pre><div class="note"><b>What goes wrong</b>A readable story (&quot;VA-2 prices were late, NAV for two debt schemes was delayed, published after midnight&quot;) that loses what the RCA needs: the +0.41% variance against the 0.30% threshold, valuation note VN-219, the decision to hold CBAF, and the open Valuation Committee question.</div></section><section class="card after"><div class="head"><div><span class="tag">After</span><span class="label">Must-preserve and drop lists, fixed output</span></div><button class="copy" type="button" data-target="after" aria-label="Copy After text">Copy</button></div><pre id="after">You compress incident logs into an incident brief that will be the ONLY input to a later root cause analysis. Nothing the RCA needs may be lost.
+
+MUST PRESERVE exactly as written (never paraphrase): incident ID, business date, timestamps of key events, scheme codes, NAV values, thresholds and percentages, file names, ISINs, user roles, valuation note IDs, deadlines.
+MUST PRESERVE: every decision, who made it, and every open question.
+DROP: monitoring heartbeats, repeated retry lines (summarise them as one line with the count and time range), chat lines with no new fact.
+
+Output:
+1. Header: incident ID, business date, schemes affected, impact in one sentence.
+2. Timeline: table with Time (IST), Event. At most 12 rows.
+3. Key figures: every number that matters, with its meaning.
+4. Decisions: who decided what, and when.
+5. Open questions.
+
+Log:
+2026-11-18 18:02:11 IST [fund-acct-batch] INFO  NAV batch started for business date 2026-11-18 (schemes=4, plans=8)
+2026-11-18 18:03:06 IST [price-loader]    WARN  VA-2 SFTP: file VA2_PRICES_20261118.csv not found, retry 1/5 in 300s
+2026-11-18 18:05:00 IST [monitoring]      INFO  Heartbeat OK (cpu=22%, mem=41%)
+2026-11-18 18:08:06 IST [price-loader]    WARN  VA-2 SFTP: file not found, retry 2/5 in 300s
+2026-11-18 18:10:00 IST [monitoring]      INFO  Heartbeat OK (cpu=19%, mem=41%)
+2026-11-18 18:23:06 IST [price-loader]    WARN  VA-2 SFTP: file not found, retry 5/5 in 300s
+2026-11-18 18:28:06 IST [price-loader]    ERROR VA-2 prices unavailable after 5 retries. Debt valuation blocked for CSDF, CBAF
+2026-11-18 18:45:30 IST [publisher]       INFO  Published NAV CBEF, CTSF to AMC website and industry website
+2026-11-18 20:15:00 IST [ops-chat]        MSG   fa.officer1: VA-2 says their pricing job failed, ETA 22:30
+2026-11-18 21:00:00 IST [monitoring]      INFO  Heartbeat OK (cpu=10%, mem=38%)
+2026-11-18 22:41:20 IST [price-loader]    WARN  VA-2 file has 612 rows, expected 640. 28 ISINs missing
+2026-11-18 22:44:02 IST [fund-acct-batch] INFO  Debt valuation started CSDF, CBAF using VA-1 for 28 missing ISINs (single-agency fallback)
+2026-11-18 22:53:10 IST [variance-check]  WARN  CSDF NAV change vs previous day +0.41% exceeds debt threshold 0.30%; benchmark +0.06%. Publication held
+2026-11-18 23:00:01 IST [publisher]       WARN  NAV publication deadline 23:00 missed for CSDF, CBAF
+2026-11-18 23:00:05 IST [monitoring]      INFO  Heartbeat OK (cpu=15%, mem=40%)
+2026-11-18 23:04:00 IST [ops-chat]        MSG   fa.officer2: CBAF passed variance check, waiting for CSDF decision before publishing both
+2026-11-19 00:20:13 IST [ops-chat]        MSG   head.fa: VA-1 price for ISIN INE0XX01234 is 2.1% above VA-2&#x27;s previous-day price. Using VA-2 previous-day price for 3 ISINs, documented in valuation note VN-219
+2026-11-19 00:34:52 IST [fund-acct-batch] INFO  NAV recomputed CSDF Regular 31.4655, Direct 33.1584 (change vs previous day +0.13%)
+2026-11-19 00:43:27 IST [publisher]       INFO  Published NAV CSDF, CBAF to AMC website and industry website (reason for delay attached)
+2026-11-19 09:15:00 IST [ops-chat]        MSG   head.ops: incident INC-4471 opened. Publication was before 10:00 am next day, so not reportable to regulator. Trustees to be informed.
+2026-11-19 11:30:00 IST [ops-chat]        MSG   compliance: confirm whether 3 ISIN override (VN-219) was approved by Valuation Committee</pre><div class="note"><b>Why it works</b>The prompt names the six kinds of fact that must survive (IDs, numbers, time, decisions, constraints, open questions) and the noise to drop. The fixed sections make an omission visible: an empty &quot;Open questions&quot; section is easy to spot.</div></section></div><div class="stack"><section class="card extra"><div class="head"><div><span class="tag">Verify</span><span class="label">Same chat: check the brief against the log</span></div><button class="copy" type="button" data-target="extra0" aria-label="Copy Verify text">Copy</button></div><pre id="extra0">Now check your brief against the original log above, line by line.
+List:
+A. Any statement in the brief that is not supported by the log (quote the brief and explain).
+B. Any fact from the log that the later RCA would need but the brief does not contain.
+C. Any number, time or ID in the brief that differs from the log.
+If a list is empty, write &quot;None found&quot;.</pre><div class="note"><b>Note</b>Run it in the same chat, so the model can see both the log and its brief. A short script that compares every number and ID in the brief with the log is a cheap second check.</div></section><section class="card expected"><div class="head"><div><span class="tag">Expected output</span><span class="label">What a good answer looks like</span></div><button class="copy" type="button" data-target="expected" aria-label="Copy Expected output text">Copy</button></div><pre id="expected">INC-4471 · business date 2026-11-18 · CSDF, CBAF published at 00:43:27 next day, after the 23:00 deadline; CBEF, CTSF on time (18:45:30).
+
+Timeline (IST)
+18:03-18:28  VA2_PRICES_20261118.csv not found, 5 retries; debt valuation blocked for CSDF, CBAF
+18:45:30     CBEF, CTSF published
+20:15        VA-2: their pricing job failed, ETA 22:30
+22:41:20     VA-2 file 612 of 640 rows; 28 ISINs missing
+22:44:02     VA-1 used for 28 ISINs (single-agency fallback)
+22:53:10     CSDF +0.41% vs threshold 0.30% (benchmark +0.06%); publication held
+23:00:01     23:00 deadline missed for CSDF, CBAF
+00:20:13     VA-2 previous-day price used for 3 ISINs (VN-219)
+00:34:52     CSDF recomputed: +0.13%, within threshold
+00:43:27     CSDF, CBAF published with reason for delay
+
+Key figures: 5 retries; 612/640 rows; 28 ISINs; +0.41% vs 0.30%; INE0XX01234 VA-1 price 2.1% above VA-2; CSDF Regular 31.4655, Direct 33.1584; +0.13%.
+Decisions: fa.officer2 held CBAF to publish with CSDF (23:04); head.fa overrode 3 ISINs, VN-219 (00:20); head.ops: not reportable to regulator, Trustees to be informed (09:15).
+Open questions: Was the VN-219 override approved by the Valuation Committee?</pre></section></div><p class="try"><b>Try it:</b> Run the Before prompt and look for 0.41%, VN-219 and the Valuation Committee question. Then run the After prompt and the Verify prompt in the same chat, and see what the verifier reports.</p><p class="seealso">See also: <a href="slide-31.html">Slide 31: Context compression: shrink without losing facts</a></p><nav class="pager bottom" aria-label="Example navigation"><a href="slide-31.html">&larr; Slide 31</a><a href="index.html">All examples</a><a href="slide-33.html">Slide 33 &rarr;</a></nav><footer>All names, data and documents on this page are fictional and for training only. Do not paste client documents, production logs, credentials or personal data into any AI tool.</footer></main><script>
+document.addEventListener('click',function(e){var b=e.target.closest('button.copy');if(!b)return;
+var t=document.getElementById(b.getAttribute('data-target')).textContent;
+function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);
+a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}});
+</script></body></html>
