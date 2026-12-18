@@ -1,0 +1,10 @@
+test_id,feature,type,automated,title,last_result
+T-101,SIP registration,API,yes,Register SIP with NACH mandate,pass
+T-102,SIP registration,API,yes,Register SIP with UPI AutoPay up to 1 lakh,pass
+T-103,SIP registration,UI,no,Registration form validation messages,pass
+T-110,SIP presentation,Batch,yes,Presentation file contains all due instalments,pass
+T-111,SIP presentation,Batch,no,Failed instalment marked and investor notified,pass
+T-112,SIP presentation,Batch,no,Three consecutive failures cancel SIP,fail
+T-120,SIP top-up,API,yes,Yearly 10 percent top-up rounded up to 10,pass
+T-121,SIP top-up,API,no,Top-up stops at cap,pass
+T-130,SIP cancellation,UI,no,Cancel SIP 10 days before next date,pass

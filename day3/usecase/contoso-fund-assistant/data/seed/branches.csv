@@ -1,0 +1,15 @@
+branch_code,branch_name,city,state,region
+BR001,Contoso Investor Centre Mumbai,Mumbai,Maharashtra,West
+BR002,Contoso Investor Centre Pune,Pune,Maharashtra,West
+BR003,Contoso Investor Centre Ahmedabad,Ahmedabad,Gujarat,West
+BR004,Contoso Investor Centre Bengaluru,Bengaluru,Karnataka,South
+BR005,Contoso Investor Centre Chennai,Chennai,Tamil Nadu,South
+BR006,Contoso Investor Centre Hyderabad,Hyderabad,Telangana,South
+BR007,Contoso Investor Centre Kochi,Kochi,Kerala,South
+BR008,Contoso Investor Centre Delhi,Delhi,Delhi,North
+BR009,Contoso Investor Centre Jaipur,Jaipur,Rajasthan,North
+BR010,Contoso Investor Centre Lucknow,Lucknow,Uttar Pradesh,North
+BR011,Contoso Investor Centre Chandigarh,Chandigarh,Chandigarh,North
+BR012,Contoso Investor Centre Kolkata,Kolkata,West Bengal,East
+BR013,Contoso Investor Centre Bhubaneswar,Bhubaneswar,Odisha,East
+BR014,Contoso Investor Centre Guwahati,Guwahati,Assam,East

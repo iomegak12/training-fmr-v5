@@ -1,5 +1,6 @@
 # ---------------------------------------------------------------
 # Secrets: never commit keys, endpoints or credentials
+# (day3/usecase/contoso-fund-assistant/.env holds a real API key)
 # ---------------------------------------------------------------
 .env
 .env.*
@@ -25,36 +26,53 @@ dist/
 .coverage
 htmlcov/
 
-# Virtual environments
+# Virtual environments (uv creates .venv/ in each project folder)
 .venv/
 venv/
 env/
 ENV/
 .conda/
 
+# Keep uv.lock and .python-version: they pin the Day 3 environments.
+
 # ---------------------------------------------------------------
 # Jupyter
 # ---------------------------------------------------------------
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/*
 .jupyter/
 profile_default/
 ipython_config.py
 
 # ---------------------------------------------------------------
-# Vector stores and local caches (Chroma persists here if enabled)
+# Vector stores and local caches
+# (Day 3 use case persists its Chroma index in .chroma/)
 # ---------------------------------------------------------------
+.chroma/
 chroma/
 chroma_db/
-.chroma/
 *.sqlite3
 .cache/
 
 # ---------------------------------------------------------------
-# Learner outputs
+# Node.js / Vite (Day 3 React UI)
+# ---------------------------------------------------------------
+node_modules/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------------------------------------------------------------
+# Learner and generated outputs
 # ---------------------------------------------------------------
 outputs/
 *.log
+# Lab 34 human review sheet, written next to the notebook
+day3/notebooks/review_sheet.csv
+# Backups made by scripts/use_solution.py and scripts/reset_mcp_skeleton.py
+fund_mcp.bak*/
 
 # ---------------------------------------------------------------
 # Office lock and temp files
@@ -64,9 +82,10 @@ outputs/
 
 # ---------------------------------------------------------------
 # Editors and IDEs
+# Root-level .vscode/ only: the use case's .vscode/mcp.json stays tracked.
 # ---------------------------------------------------------------
-.vscode/*
-!.vscode/extensions.json
+/.vscode/*
+!/.vscode/extensions.json
 .idea/
 *.swp
 *.swo

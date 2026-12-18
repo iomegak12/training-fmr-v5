@@ -1,0 +1,6 @@
+defect_id,feature,severity,found_in,summary,root_cause
+D-2209,SIP presentation,High,Production,Instalments presented twice after batch restart,Job not idempotent on restart
+D-2231,SIP top-up,Medium,UAT,Top-up applied during SIP pause in pilot,Pause flag not checked by top-up job
+D-2240,SIP presentation,High,Production,Bank-side file rejection counted as investor failure and SIP cancelled,Failure reason not distinguished
+D-2251,Notifications,Low,UAT,Reminder SMS sent on a public holiday at 3 am,Scheduler used UTC
+D-2263,SIP cancellation,Medium,Production,Cancellation within 10 days still debited the next instalment,Cut-off rule misread

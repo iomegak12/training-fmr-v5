@@ -24,7 +24,9 @@ Examples of unacceptable behaviour:
 - Public or private harassment
 - Publishing others' private information, such as a physical or email address, without their explicit permission
 - Sharing another participant's credentials, code or data, or a client's confidential material
-- Using lab prompts or models to generate harassing, hateful or harmful content
+- Using the trainer-provided Azure OpenAI keys or deployments for anything outside the course, or passing them on to others
+- Using lab prompts, agents, MCP tools or models to generate harassing, hateful or harmful content
+- Deliberately disrupting a shared session, for example by exhausting the class's model quota or interfering with a live demo
 - Other conduct that could reasonably be considered inappropriate in a professional setting
 
 ## Enforcement responsibilities
@@ -35,7 +37,7 @@ Maintainers have the right and responsibility to remove, edit or reject comments
 
 ## Scope
 
-This Code of Conduct applies within all project spaces: the repository, its issues and pull requests, and live or virtual training sessions that use this material. It also applies when an individual officially represents the project in public spaces.
+This Code of Conduct applies within all project spaces: the repository, its issues and pull requests, and live or virtual training sessions that use this material, including live-build sessions, screen shares and any chat channels set up for the course. It also applies when an individual officially represents the project in public spaces.
 
 ## Reporting
 

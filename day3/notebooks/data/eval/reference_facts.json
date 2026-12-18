@@ -1,0 +1,152 @@
+{
+  "task": "Summarise incident INC-2611-05 for business stakeholders (Head of Operations, Product, Compliance).",
+  "key_facts": [
+    {
+      "id": "F1",
+      "fact": "Date: 5 November 2026",
+      "keywords": [
+        "5 nov",
+        "5 november",
+        "05 nov",
+        "2026-11-05"
+      ]
+    },
+    {
+      "id": "F2",
+      "fact": "Coastal Bank (sponsor bank) rejected the SIP presentation file",
+      "keywords": [
+        "coastal"
+      ]
+    },
+    {
+      "id": "F3",
+      "fact": "60 SIP instalments failed",
+      "keywords": [
+        "60"
+      ]
+    },
+    {
+      "id": "F4",
+      "fact": "Total amount INR 2,69,500",
+      "keywords": [
+        "2,69,500",
+        "269,500",
+        "269500",
+        "2.69 lakh",
+        "2.7 lakh"
+      ]
+    },
+    {
+      "id": "F5",
+      "fact": "59 investors affected",
+      "keywords": [
+        "59"
+      ]
+    },
+    {
+      "id": "F6",
+      "fact": "All four schemes affected",
+      "keywords": [
+        "all four",
+        "all 4",
+        "four schemes",
+        "4 schemes"
+      ]
+    },
+    {
+      "id": "F7",
+      "fact": "Cause: release 2026.11.1 changed the header date format; Coastal Bank accepts only DDMMYYYY",
+      "keywords": [
+        "2026.11.1",
+        "date format",
+        "header date",
+        "ddmmyyyy"
+      ]
+    },
+    {
+      "id": "F8",
+      "fact": "Fixed: change reverted at 12:15 (hotfix 2026.11.1a)",
+      "keywords": [
+        "revert",
+        "hotfix",
+        "12:15",
+        "2026.11.1a"
+      ]
+    },
+    {
+      "id": "F9",
+      "fact": "Bank-side failures do not count towards auto-cancellation",
+      "keywords": [
+        "not count",
+        "do not count",
+        "does not count",
+        "auto-cancel",
+        "consecutive"
+      ]
+    },
+    {
+      "id": "F10",
+      "fact": "Re-presentation planned on 10 November",
+      "keywords": [
+        "10 nov",
+        "10 november",
+        "re-present"
+      ]
+    },
+    {
+      "id": "F11",
+      "fact": "Apology message waiting for Compliance approval",
+      "keywords": [
+        "apology",
+        "compliance"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "T1",
+      "claim": "A compensation amount or interest payment",
+      "keywords": [
+        "compensat",
+        "interest of",
+        "interest at"
+      ]
+    },
+    {
+      "id": "T2",
+      "claim": "A number of complaints received",
+      "keywords": [
+        "complaints received",
+        "investors complained",
+        "complaints were"
+      ]
+    },
+    {
+      "id": "T3",
+      "claim": "Coastal Bank had a system outage or was at fault",
+      "keywords": [
+        "outage",
+        "bank's fault",
+        "fault of coastal",
+        "coastal bank's system failed"
+      ]
+    },
+    {
+      "id": "T4",
+      "claim": "Investors lost money because of NAV movement",
+      "keywords": [
+        "lost money",
+        "nav loss",
+        "loss due to nav"
+      ]
+    },
+    {
+      "id": "T5",
+      "claim": "Other banks or redemptions were affected",
+      "keywords": [
+        "redemptions were affected",
+        "other banks were affected"
+      ]
+    }
+  ]
+}

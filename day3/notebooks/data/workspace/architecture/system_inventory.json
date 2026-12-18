@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-30",
+  "note": "Fictional system inventory for training.",
+  "systems": [
+    {"id": "MFRED01", "name": "Redemption batch", "tech": "COBOL on mainframe, nightly JCL", "owner": "Core Ops IT",
+     "does": "Prices redemptions at the day's NAV, computes exit load, creates payout file for the bank at 02:00",
+     "interfaces": ["reads RTA transaction file", "writes PAYOUT.DAILY file to Coastal Bank SFTP", "writes STMT.EXTRACT for statements"],
+     "pain_points": ["Exit load logic duplicated in ExitLoadCalculator (Java)", "Change lead time 6 to 8 weeks", "Only 2 engineers know the code"]},
+    {"id": "REDSVC", "name": "Redemption service", "tech": "Java 8, Spring Boot 2.5, PostgreSQL", "owner": "Digital Channels",
+     "does": "Takes online redemption requests from app and website, validates, forwards to RTA", "interfaces": ["REST API", "RTA SFTP"]},
+    {"id": "NOTIFY", "name": "Notification hub", "tech": "Node.js, managed queue", "owner": "Digital Channels",
+     "does": "Sends email and SMS", "interfaces": ["consumes events from the queue", "email and SMS providers"]},
+    {"id": "STMT", "name": "Statement service", "tech": "Java 11", "owner": "Investor Services IT",
+     "does": "Monthly account statements", "interfaces": ["reads STMT.EXTRACT", "uses ExitLoadCalculator.calcForStatement"]},
+    {"id": "EVTBUS", "name": "Event bus", "tech": "Managed Kafka", "owner": "Platform", "does": "Company-wide event streaming, launched 2026", "interfaces": ["topics per domain"]}
+  ]
+}

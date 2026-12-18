@@ -1,0 +1,7 @@
+# Day 3 notebooks (Python 3.11+). Preferred: uv sync. Alternative: pip install -r requirements.txt
+langchain>=1.0
+langchain-openai>=1.0
+langgraph>=1.0
+pydantic>=2.7
+pandas>=2.2
+jupyter

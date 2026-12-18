@@ -1,0 +1,5 @@
+scheme_code,scheme_name,category,riskometer,benchmark,fund_manager,launch_date,exit_load_pct,exit_load_days,lock_in_years,min_lumpsum,min_sip_monthly,ter_regular_pct,ter_direct_pct
+CBEF,Contoso Bluechip Equity Fund,Equity: large cap,Very High,Large Cap 100 TRI,Ananya Rao,2015-03-12,1.0,365,0,5000,500,1.85,0.92
+CSDF,Contoso Short Duration Debt Fund,Debt: short duration,Moderate,Short Duration Debt Index,Vikram Iyer,2017-08-05,0.25,30,0,5000,1000,0.95,0.38
+CBAF,Contoso Balanced Advantage Fund,Hybrid: balanced advantage,High,Hybrid 50:50 Moderate Index,"Meera Kulkarni (equity), Vikram Iyer (debt)",2019-01-20,1.0,365,0,5000,1000,1.72,0.68
+CTSF,Contoso Tax Saver (ELSS) Fund,Equity: ELSS,Very High,Broad Market 500 TRI,Ananya Rao,2012-12-01,0.0,0,3,500,500,1.95,1.05

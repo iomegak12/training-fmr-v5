@@ -1,0 +1,103 @@
+{
+  "as_on": "2026-11-30",
+  "disclaimer": "Fictional data for training only. Not investment advice.",
+  "schemes": [
+    {
+      "scheme_code": "CBEF",
+      "scheme_name": "Contoso Bluechip Equity Fund",
+      "category": "Equity: large cap",
+      "riskometer": "Very High",
+      "benchmark": "Large Cap 100 TRI",
+      "fund_manager": "Ananya Rao",
+      "launch_date": "2015-03-12",
+      "aum_crore": 12480,
+      "ter_regular_pct": 1.85,
+      "ter_direct_pct": 0.92,
+      "exit_load": {
+        "rate_pct": 1.0,
+        "within_days": 365,
+        "notes": "Nil after 365 days"
+      },
+      "lock_in_years": 0,
+      "min_lumpsum": 5000,
+      "min_additional": 1000,
+      "min_sip_monthly": 500,
+      "min_sip_instalments": 12,
+      "redemption_payment_business_days": 3,
+      "source_document": "01-contoso-bluechip-equity-fund-sid.md"
+    },
+    {
+      "scheme_code": "CSDF",
+      "scheme_name": "Contoso Short Duration Debt Fund",
+      "category": "Debt: short duration",
+      "riskometer": "Moderate",
+      "benchmark": "Short Duration Debt Index",
+      "fund_manager": "Vikram Iyer",
+      "launch_date": "2017-08-05",
+      "aum_crore": 4215,
+      "ter_regular_pct": 0.95,
+      "ter_direct_pct": 0.38,
+      "exit_load": {
+        "rate_pct": 0.25,
+        "within_days": 30,
+        "notes": "Nil after 30 days"
+      },
+      "lock_in_years": 0,
+      "min_lumpsum": 5000,
+      "min_additional": 1000,
+      "min_sip_monthly": 1000,
+      "min_sip_instalments": 6,
+      "redemption_payment_business_days": 1,
+      "source_document": "02-contoso-short-duration-debt-fund-sid.md"
+    },
+    {
+      "scheme_code": "CBAF",
+      "scheme_name": "Contoso Balanced Advantage Fund",
+      "category": "Hybrid: balanced advantage",
+      "riskometer": "High",
+      "benchmark": "Hybrid 50:50 Moderate Index",
+      "fund_manager": "Meera Kulkarni (equity), Vikram Iyer (debt)",
+      "launch_date": "2019-01-20",
+      "aum_crore": 7930,
+      "ter_regular_pct": 1.72,
+      "ter_direct_pct": 0.68,
+      "exit_load": {
+        "rate_pct": 1.0,
+        "within_days": 365,
+        "free_units_pct": 10,
+        "notes": "First 10% of units of each purchase free of load within 1 year; nil after 1 year"
+      },
+      "lock_in_years": 0,
+      "min_lumpsum": 5000,
+      "min_additional": 1000,
+      "min_sip_monthly": 1000,
+      "min_sip_instalments": 6,
+      "redemption_payment_business_days": 3,
+      "source_document": "03-contoso-balanced-advantage-fund-sid.md"
+    },
+    {
+      "scheme_code": "CTSF",
+      "scheme_name": "Contoso Tax Saver (ELSS) Fund",
+      "category": "Equity: ELSS",
+      "riskometer": "Very High",
+      "benchmark": "Broad Market 500 TRI",
+      "fund_manager": "Ananya Rao",
+      "launch_date": "2012-12-01",
+      "aum_crore": 3640,
+      "ter_regular_pct": 1.95,
+      "ter_direct_pct": 1.05,
+      "exit_load": {
+        "rate_pct": 0.0,
+        "within_days": 0,
+        "notes": "Nil; 3-year lock-in per unit"
+      },
+      "lock_in_years": 3,
+      "min_lumpsum": 500,
+      "min_additional": 500,
+      "min_sip_monthly": 500,
+      "min_sip_instalments": 6,
+      "redemption_payment_business_days": 3,
+      "source_document": "04-contoso-tax-saver-elss-fund-sid.md"
+    }
+  ]
+}

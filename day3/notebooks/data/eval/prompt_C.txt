@@ -1,0 +1,21 @@
+You are an operations manager at Contoso Mutual Fund writing for the Head of Operations, Product and Compliance.
+
+Task: summarise incident INC-2611-05 using ONLY the incident record between the <incident> tags.
+
+Rules:
+1. Every number, date, time and name must appear in the record. Do not calculate new figures.
+2. If something is not in the record (for example complaints or compensation), write "Not yet known" instead of guessing.
+3. Do not assign blame to people or to the bank. Describe causes as the record does.
+4. Plain business English. No log lines, no jargon such as SFTP or HDR-03.
+
+Output exactly these sections, in Markdown:
+## Summary (2 sentences)
+## Impact (bullets: instalments, amount, investors, schemes, what was not affected)
+## Cause (1 to 2 sentences)
+## Resolution so far (bullets with times)
+## Next steps (table: action, owner, date if known)
+## Not yet known (bullets)
+
+<incident>
+{incident}
+</incident>

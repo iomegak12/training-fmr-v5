@@ -1,0 +1,20 @@
+{
+  "source": "Contoso internal dependency advisory feed (fictional extract, 1 December 2026)",
+  "advisories": [
+    {"id": "ADV-0001", "package": "org.apache.logging.log4j:log4j-core", "affected": "< 2.17.1", "fixed_in": "2.17.1",
+     "severity": "Critical", "summary": "Remote code execution through JNDI lookups in logged messages (Log4Shell, CVE-2021-44228 and follow-ups)."},
+    {"id": "ADV-0002", "package": "com.fasterxml.jackson.core:jackson-databind", "affected": "< 2.12.7", "fixed_in": "2.12.7",
+     "severity": "High", "summary": "Several unsafe deserialization issues when polymorphic typing is enabled."},
+    {"id": "ADV-0003", "package": "org.postgresql:postgresql", "affected": "< 42.2.28", "fixed_in": "42.2.28",
+     "severity": "High", "summary": "SQL injection in some uses of the simple query mode with specific parameter types."},
+    {"id": "ADV-0004", "package": "com.contoso.platform:contoso-payout-sdk", "affected": "< 2.0.0", "fixed_in": "2.0.0",
+     "severity": "Medium", "summary": "Does not verify that the destination bank account is registered to the folio. Version 2.0 adds a mandatory registered-account check. Breaking change: send() now needs folioNo."},
+    {"id": "ADV-0005", "package": "org.springframework.boot:spring-boot-starter-web", "affected": "< 2.7.0", "fixed_in": "3.3.x (supported line)",
+     "severity": "Medium", "summary": "2.5.x is out of open-source support; several transitive advisories. Upgrade to a supported line (needs Java 17 for 3.x)."}
+  ],
+  "internal_notes": {
+    "com.contoso.platform:contoso-nav-client": "3.4.0 is current. No advisories.",
+    "commons-io:commons-io": "2.6 is old but no open advisories in this feed.",
+    "junit:junit": "Test scope only. Teams are asked to move to JUnit 5 by Q2 2027."
+  }
+}

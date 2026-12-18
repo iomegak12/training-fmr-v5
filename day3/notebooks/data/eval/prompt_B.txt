@@ -1,0 +1,4 @@
+You are an operations manager at a mutual fund. Write a short summary of the incident below for senior business stakeholders.
+Use these headings: What happened, Impact, Cause, Fix, Next steps. Keep it under 200 words.
+
+{incident}

@@ -1,0 +1,1278 @@
+sip_id,folio_no,monthly_amount,sip_day,start_date,end_date,mandate_type,sponsor_bank,status,registered_channel
+SIP500001,F7000001,10000.00,5,2026-01-31,,NACH,Union Co-operative Bank,Active,Website
+SIP500002,F7000003,10000.00,10,2026-04-06,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500003,F7000004,15000.00,1,2025-11-23,,NACH,Harbour Bank,Active,Branch
+SIP500004,F7000005,15000.00,20,2026-05-27,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500005,F7000006,5000.00,5,2025-12-29,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500006,F7000007,500.00,1,2025-07-04,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500007,F7000008,1000.00,25,2025-12-06,,NACH,Coastal Bank,Active,Website
+SIP500008,F7000009,3000.00,15,2026-05-25,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500009,F7000011,3000.00,20,2025-03-05,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500010,F7000016,1000.00,20,2025-07-29,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500011,F7000017,15000.00,1,2025-06-25,2026-09-05,UPI AutoPay,Harbour Bank,Cancelled,Distributor Platform
+SIP500012,F7000020,5000.00,10,2026-03-11,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500013,F7000021,2000.00,10,2025-01-14,2025-05-25,NACH,Metro City Bank,Cancelled,Branch
+SIP500014,F7000022,1000.00,10,2025-05-04,2025-11-01,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500015,F7000023,1000.00,25,2025-12-21,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500016,F7000025,15000.00,1,2025-06-14,,NACH,Union Co-operative Bank,Active,Website
+SIP500017,F7000026,10000.00,20,2026-01-24,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500018,F7000027,2000.00,25,2025-08-16,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500019,F7000028,2000.00,5,2026-04-26,2026-11-25,NACH,Northern Trust Bank,Cancelled,Website
+SIP500020,F7000029,500.00,5,2025-09-28,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500021,F7000032,2500.00,1,2025-01-29,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500022,F7000033,2000.00,20,2025-11-02,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500023,F7000034,1000.00,10,2025-08-06,,NACH,Harbour Bank,Active,Mobile App
+SIP500024,F7000035,10000.00,25,2026-02-05,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500025,F7000036,15000.00,25,2025-08-20,,NACH,Coastal Bank,Active,Website
+SIP500026,F7000037,15000.00,10,2025-04-20,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500027,F7000038,2500.00,5,2026-04-27,,UPI AutoPay,Coastal Bank,Paused,Branch
+SIP500028,F7000039,3000.00,15,2026-02-09,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500029,F7000040,2000.00,15,2026-03-03,,NACH,Harbour Bank,Paused,Branch
+SIP500030,F7000041,10000.00,20,2026-04-26,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500031,F7000042,500.00,25,2026-06-01,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500032,F7000044,3000.00,1,2025-07-21,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500033,F7000045,1000.00,20,2025-07-18,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500034,F7000047,15000.00,15,2026-02-08,,NACH,Union Co-operative Bank,Active,Website
+SIP500035,F7000049,10000.00,1,2025-08-17,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500036,F7000053,1000.00,25,2025-03-06,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500037,F7000054,1000.00,15,2025-03-01,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500038,F7000057,5000.00,20,2026-05-08,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500039,F7000058,2500.00,5,2026-01-17,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500040,F7000059,3000.00,15,2026-05-17,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500041,F7000060,3000.00,20,2025-12-11,,NACH,Union Co-operative Bank,Paused,Distributor Platform
+SIP500042,F7000063,1000.00,20,2025-07-24,2026-06-10,UPI AutoPay,Harbour Bank,Completed,Distributor Platform
+SIP500043,F7000064,2000.00,5,2026-04-03,2026-09-03,NACH,Metro City Bank,Completed,Mobile App
+SIP500044,F7000065,1000.00,5,2025-12-18,,NACH,Metro City Bank,Active,Website
+SIP500045,F7000066,1000.00,20,2026-03-12,,NACH,Harbour Bank,Active,Website
+SIP500046,F7000067,2000.00,20,2025-11-20,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500047,F7000070,5000.00,1,2025-08-05,,NACH,Harbour Bank,Active,Website
+SIP500048,F7000071,1000.00,15,2025-07-08,,NACH,Harbour Bank,Active,Mobile App
+SIP500049,F7000072,500.00,1,2026-05-28,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500050,F7000073,15000.00,15,2026-05-18,,NACH,Coastal Bank,Active,Mobile App
+SIP500051,F7000074,15000.00,25,2025-04-04,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500052,F7000075,15000.00,25,2026-03-21,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500053,F7000076,10000.00,10,2025-11-20,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500054,F7000082,10000.00,5,2025-02-28,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500055,F7000084,10000.00,25,2025-06-21,,NACH,Coastal Bank,Active,Branch
+SIP500056,F7000086,3000.00,5,2026-04-27,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500057,F7000088,5000.00,20,2025-12-08,,NACH,Northern Trust Bank,Active,Branch
+SIP500058,F7000089,3000.00,10,2025-04-21,,NACH,Coastal Bank,Active,Branch
+SIP500059,F7000090,15000.00,10,2025-05-23,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500060,F7000091,3000.00,20,2026-04-22,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500061,F7000092,10000.00,1,2025-05-30,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500062,F7000093,3000.00,10,2026-06-22,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500063,F7000094,2500.00,10,2025-05-13,,NACH,Northern Trust Bank,Active,Branch
+SIP500064,F7000095,500.00,15,2026-05-18,2026-10-28,NACH,Coastal Bank,Cancelled,Branch
+SIP500065,F7000097,10000.00,20,2025-10-15,,NACH,Coastal Bank,Active,Mobile App
+SIP500066,F7000098,10000.00,10,2025-04-18,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500067,F7000099,15000.00,10,2026-01-31,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500068,F7000100,3000.00,20,2026-04-04,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500069,F7000101,3000.00,1,2025-12-25,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500070,F7000102,2000.00,5,2026-07-02,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500071,F7000103,5000.00,1,2026-04-09,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500072,F7000104,500.00,10,2025-01-21,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500073,F7000105,1000.00,25,2025-09-26,2026-01-25,UPI AutoPay,Harbour Bank,Cancelled,Branch
+SIP500074,F7000107,10000.00,15,2026-04-05,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500075,F7000108,2000.00,5,2026-04-10,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500076,F7000110,1000.00,10,2025-10-11,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500077,F7000111,2000.00,10,2025-03-06,2026-09-12,NACH,Harbour Bank,Cancelled,Branch
+SIP500078,F7000112,10000.00,1,2026-03-23,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500079,F7000113,2000.00,15,2026-03-03,,NACH,Union Co-operative Bank,Active,Branch
+SIP500080,F7000116,5000.00,20,2025-11-13,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500081,F7000117,15000.00,10,2026-06-06,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500082,F7000119,1000.00,1,2025-06-17,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500083,F7000120,500.00,15,2025-08-07,,NACH,Coastal Bank,Active,Website
+SIP500084,F7000121,10000.00,25,2025-07-03,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500085,F7000124,2000.00,5,2025-04-12,,NACH,Coastal Bank,Paused,Mobile App
+SIP500086,F7000126,2000.00,10,2025-02-08,,NACH,Harbour Bank,Active,Branch
+SIP500087,F7000127,2500.00,5,2025-05-30,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500088,F7000128,5000.00,20,2026-02-10,2026-11-25,NACH,Northern Trust Bank,Completed,Website
+SIP500089,F7000132,10000.00,15,2026-02-02,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500090,F7000133,15000.00,25,2025-03-01,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500091,F7000137,2500.00,1,2026-05-01,,NACH,Metro City Bank,Active,Website
+SIP500092,F7000138,5000.00,1,2025-07-15,,NACH,Harbour Bank,Active,Branch
+SIP500093,F7000139,1000.00,5,2026-01-09,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP500094,F7000140,5000.00,10,2025-05-10,,NACH,Union Co-operative Bank,Active,Website
+SIP500095,F7000142,15000.00,1,2025-05-08,2025-11-13,UPI AutoPay,Northern Trust Bank,Cancelled,Mobile App
+SIP500096,F7000144,5000.00,1,2026-05-26,,NACH,Metro City Bank,Active,Mobile App
+SIP500097,F7000145,2000.00,20,2025-10-12,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500098,F7000148,2000.00,10,2026-02-14,,NACH,Union Co-operative Bank,Active,Website
+SIP500099,F7000149,500.00,25,2025-02-23,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500100,F7000150,1000.00,25,2025-06-14,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500101,F7000151,10000.00,5,2025-08-27,,NACH,Union Co-operative Bank,Active,Website
+SIP500102,F7000152,3000.00,25,2025-11-13,,NACH,Coastal Bank,Active,Website
+SIP500103,F7000154,1000.00,10,2026-05-29,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500104,F7000155,2000.00,1,2026-04-01,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500105,F7000156,2000.00,20,2025-02-10,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500106,F7000159,10000.00,1,2026-01-09,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500107,F7000164,10000.00,1,2025-07-06,2026-02-20,UPI AutoPay,Northern Trust Bank,Completed,Mobile App
+SIP500108,F7000167,2500.00,25,2026-03-30,,NACH,Coastal Bank,Active,Mobile App
+SIP500109,F7000169,2500.00,15,2025-11-22,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500110,F7000170,2500.00,1,2026-02-11,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500111,F7000171,2500.00,10,2025-06-07,,NACH,Union Co-operative Bank,Active,Branch
+SIP500112,F7000172,2000.00,5,2025-07-30,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500113,F7000173,5000.00,10,2025-11-03,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500114,F7000175,500.00,15,2025-12-26,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500115,F7000177,2000.00,1,2025-06-15,,NACH,Metro City Bank,Paused,Distributor Platform
+SIP500116,F7000179,1000.00,10,2025-02-16,,NACH,Harbour Bank,Active,Website
+SIP500117,F7000181,10000.00,15,2025-02-23,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500118,F7000183,500.00,5,2025-09-10,,NACH,Harbour Bank,Active,Branch
+SIP500119,F7000184,1000.00,15,2025-12-05,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500120,F7000185,1000.00,15,2025-07-06,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500121,F7000186,5000.00,15,2026-04-19,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500122,F7000190,15000.00,1,2026-04-22,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500123,F7000193,2500.00,5,2026-04-24,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500124,F7000194,15000.00,5,2026-02-03,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500125,F7000195,5000.00,15,2025-04-27,,NACH,Northern Trust Bank,Active,Branch
+SIP500126,F7000196,1000.00,1,2025-09-22,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500127,F7000197,5000.00,5,2025-04-12,,NACH,Northern Trust Bank,Paused,Website
+SIP500128,F7000198,5000.00,1,2025-07-29,2026-11-25,UPI AutoPay,Union Co-operative Bank,Cancelled,Branch
+SIP500129,F7000199,3000.00,25,2025-12-07,,NACH,Harbour Bank,Active,Website
+SIP500130,F7000200,3000.00,1,2025-09-13,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500131,F7000202,1000.00,5,2025-07-13,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500132,F7000203,2000.00,20,2025-11-02,2026-11-25,NACH,Metro City Bank,Cancelled,Website
+SIP500133,F7000205,15000.00,25,2026-04-01,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP500134,F7000206,3000.00,20,2025-05-19,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500135,F7000210,2500.00,25,2025-02-20,2026-08-24,NACH,Harbour Bank,Cancelled,Website
+SIP500136,F7000211,500.00,10,2025-03-07,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500137,F7000215,2000.00,5,2025-05-07,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500138,F7000217,500.00,20,2025-12-08,,NACH,Coastal Bank,Active,Mobile App
+SIP500139,F7000218,2000.00,15,2025-08-13,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500140,F7000222,3000.00,5,2025-03-20,,UPI AutoPay,Union Co-operative Bank,Paused,Distributor Platform
+SIP500141,F7000223,1000.00,5,2025-03-31,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500142,F7000224,2500.00,10,2026-06-07,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500143,F7000226,15000.00,20,2026-05-19,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500144,F7000227,2000.00,10,2026-01-03,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500145,F7000228,5000.00,10,2026-02-28,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500146,F7000229,2000.00,15,2026-06-06,,UPI AutoPay,Union Co-operative Bank,Paused,Distributor Platform
+SIP500147,F7000231,1000.00,20,2025-11-06,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500148,F7000232,500.00,1,2025-10-15,2026-11-25,NACH,Coastal Bank,Completed,Branch
+SIP500149,F7000234,500.00,25,2026-07-05,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500150,F7000236,10000.00,15,2026-01-17,,NACH,Harbour Bank,Active,Branch
+SIP500151,F7000237,2500.00,5,2025-08-07,,UPI AutoPay,Harbour Bank,Paused,Distributor Platform
+SIP500152,F7000239,15000.00,5,2026-06-07,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500153,F7000240,10000.00,15,2025-11-29,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500154,F7000242,3000.00,1,2025-08-20,,NACH,Coastal Bank,Active,Mobile App
+SIP500155,F7000243,1000.00,5,2025-10-14,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500156,F7000245,3000.00,10,2025-11-04,,UPI AutoPay,Coastal Bank,Paused,Mobile App
+SIP500157,F7000246,3000.00,25,2025-04-05,2026-07-27,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500158,F7000247,1000.00,20,2025-03-23,2026-01-04,NACH,Coastal Bank,Cancelled,Mobile App
+SIP500159,F7000249,2000.00,1,2025-06-08,,NACH,Harbour Bank,Active,Mobile App
+SIP500160,F7000250,2000.00,5,2025-06-15,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500161,F7000251,2000.00,25,2026-02-08,2026-08-03,UPI AutoPay,Harbour Bank,Cancelled,Branch
+SIP500162,F7000253,1000.00,25,2025-08-28,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500163,F7000254,1000.00,25,2026-03-13,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500164,F7000255,2500.00,5,2025-11-12,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500165,F7000257,15000.00,5,2025-03-25,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500166,F7000259,10000.00,25,2025-10-19,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP500167,F7000260,10000.00,15,2025-05-09,2026-06-26,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP500168,F7000263,1000.00,5,2026-06-28,2026-11-25,NACH,Union Co-operative Bank,Cancelled,Branch
+SIP500169,F7000265,500.00,10,2026-05-29,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500170,F7000268,500.00,25,2025-10-24,,NACH,Coastal Bank,Active,Mobile App
+SIP500171,F7000269,1000.00,20,2025-07-08,,UPI AutoPay,Union Co-operative Bank,Paused,Distributor Platform
+SIP500172,F7000270,15000.00,25,2025-09-09,2026-02-22,UPI AutoPay,Union Co-operative Bank,Cancelled,Website
+SIP500173,F7000271,5000.00,25,2025-11-30,,NACH,Coastal Bank,Active,Branch
+SIP500174,F7000273,1000.00,5,2026-04-16,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500175,F7000274,15000.00,5,2026-03-11,,NACH,Metro City Bank,Active,Mobile App
+SIP500176,F7000276,2000.00,1,2025-06-23,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500177,F7000277,5000.00,10,2026-05-20,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500178,F7000278,2500.00,15,2026-04-24,,NACH,Coastal Bank,Active,Mobile App
+SIP500179,F7000279,15000.00,15,2025-08-26,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500180,F7000280,2000.00,1,2025-03-24,2026-01-02,UPI AutoPay,Union Co-operative Bank,Completed,Mobile App
+SIP500181,F7000281,2500.00,25,2025-02-21,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500182,F7000282,5000.00,20,2025-07-25,,UPI AutoPay,Coastal Bank,Paused,Distributor Platform
+SIP500183,F7000283,1000.00,15,2026-06-03,2026-11-25,NACH,Coastal Bank,Completed,Branch
+SIP500184,F7000284,2000.00,1,2025-09-07,,NACH,Northern Trust Bank,Active,Branch
+SIP500185,F7000285,10000.00,15,2025-12-19,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500186,F7000287,3000.00,25,2026-04-10,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500187,F7000288,2000.00,20,2025-02-18,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500188,F7000289,2500.00,5,2025-11-12,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500189,F7000290,500.00,25,2025-10-21,2026-04-30,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP500190,F7000291,10000.00,25,2026-06-02,,NACH,Union Co-operative Bank,Active,Website
+SIP500191,F7000292,15000.00,1,2026-03-24,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500192,F7000293,3000.00,5,2026-01-18,,NACH,Northern Trust Bank,Paused,Website
+SIP500193,F7000294,1000.00,10,2025-10-06,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500194,F7000298,1000.00,10,2026-05-17,,NACH,Metro City Bank,Active,Branch
+SIP500195,F7000301,5000.00,25,2026-01-30,2026-11-25,NACH,Coastal Bank,Completed,Branch
+SIP500196,F7000302,2000.00,1,2025-10-28,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500197,F7000303,5000.00,25,2025-01-27,,NACH,Northern Trust Bank,Active,Website
+SIP500198,F7000304,2000.00,15,2025-08-11,,NACH,Harbour Bank,Active,Mobile App
+SIP500199,F7000308,5000.00,5,2025-11-10,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500200,F7000309,2500.00,10,2025-10-21,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500201,F7000310,3000.00,15,2025-08-23,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500202,F7000312,15000.00,1,2026-01-01,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500203,F7000314,1000.00,1,2025-07-02,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500204,F7000315,15000.00,5,2026-01-22,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500205,F7000316,2500.00,15,2025-09-05,2026-11-25,NACH,Metro City Bank,Cancelled,Website
+SIP500206,F7000317,1000.00,1,2025-07-12,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500207,F7000318,1000.00,25,2025-11-07,,NACH,Metro City Bank,Active,Mobile App
+SIP500208,F7000319,10000.00,1,2025-09-05,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500209,F7000321,5000.00,25,2025-06-27,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500210,F7000325,3000.00,5,2025-06-01,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500211,F7000326,1000.00,10,2025-09-11,,NACH,Metro City Bank,Active,Website
+SIP500212,F7000327,2000.00,10,2026-03-21,2026-11-25,NACH,Metro City Bank,Completed,Mobile App
+SIP500213,F7000329,1000.00,25,2026-03-20,,NACH,Harbour Bank,Active,Mobile App
+SIP500214,F7000330,1000.00,20,2025-02-12,,NACH,Northern Trust Bank,Active,Website
+SIP500215,F7000333,2500.00,15,2026-05-14,,NACH,Harbour Bank,Active,Mobile App
+SIP500216,F7000334,10000.00,5,2025-02-18,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500217,F7000335,15000.00,20,2025-06-30,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500218,F7000337,3000.00,25,2026-03-23,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500219,F7000338,1000.00,1,2025-09-22,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500220,F7000340,500.00,25,2025-02-03,,NACH,Union Co-operative Bank,Active,Branch
+SIP500221,F7000341,3000.00,20,2025-08-10,,NACH,Union Co-operative Bank,Active,Website
+SIP500222,F7000342,1000.00,5,2025-06-12,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500223,F7000344,15000.00,1,2026-06-14,2026-11-25,NACH,Coastal Bank,Cancelled,Mobile App
+SIP500224,F7000345,1000.00,15,2026-02-28,,NACH,Northern Trust Bank,Active,Branch
+SIP500225,F7000348,5000.00,10,2026-02-06,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500226,F7000350,1000.00,20,2025-04-30,,NACH,Metro City Bank,Active,Mobile App
+SIP500227,F7000351,1000.00,5,2025-03-12,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500228,F7000352,2500.00,20,2025-06-07,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500229,F7000353,2000.00,15,2025-10-19,,NACH,Northern Trust Bank,Active,Website
+SIP500230,F7000356,15000.00,5,2026-04-28,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500231,F7000357,10000.00,10,2025-05-10,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500232,F7000361,2000.00,5,2025-07-29,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500233,F7000362,2000.00,20,2025-04-12,,NACH,Coastal Bank,Active,Branch
+SIP500234,F7000363,10000.00,20,2026-04-10,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500235,F7000364,10000.00,20,2026-05-17,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Mobile App
+SIP500236,F7000365,1000.00,25,2025-10-29,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500237,F7000366,5000.00,25,2025-02-07,,NACH,Coastal Bank,Active,Website
+SIP500238,F7000370,2000.00,10,2025-11-23,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500239,F7000372,15000.00,10,2026-07-04,,NACH,Coastal Bank,Active,Website
+SIP500240,F7000376,2000.00,25,2025-04-24,,NACH,Northern Trust Bank,Active,Branch
+SIP500241,F7000378,2000.00,5,2025-09-19,,NACH,Harbour Bank,Active,Branch
+SIP500242,F7000379,500.00,10,2026-04-24,,NACH,Metro City Bank,Active,Mobile App
+SIP500243,F7000382,2500.00,1,2025-12-23,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500244,F7000384,1000.00,10,2025-11-30,,NACH,Harbour Bank,Active,Mobile App
+SIP500245,F7000386,500.00,15,2025-07-12,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500246,F7000387,5000.00,15,2026-05-28,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500247,F7000389,1000.00,1,2026-03-28,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500248,F7000390,500.00,10,2025-09-23,2026-11-25,NACH,Northern Trust Bank,Completed,Branch
+SIP500249,F7000391,500.00,20,2025-10-14,2026-09-01,NACH,Union Co-operative Bank,Cancelled,Branch
+SIP500250,F7000392,3000.00,5,2025-05-02,,NACH,Coastal Bank,Active,Mobile App
+SIP500251,F7000393,5000.00,20,2025-12-14,2026-11-25,NACH,Metro City Bank,Completed,Branch
+SIP500252,F7000394,2000.00,20,2026-06-28,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500253,F7000395,2000.00,15,2026-04-14,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500254,F7000397,10000.00,1,2025-07-31,2026-05-11,NACH,Metro City Bank,Cancelled,Branch
+SIP500255,F7000401,1000.00,5,2025-03-22,,UPI AutoPay,Harbour Bank,Paused,Website
+SIP500256,F7000402,5000.00,15,2025-12-02,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500257,F7000403,2000.00,1,2025-02-07,,NACH,Northern Trust Bank,Active,Branch
+SIP500258,F7000406,2000.00,5,2026-01-10,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500259,F7000407,2500.00,1,2026-02-15,,NACH,Metro City Bank,Active,Mobile App
+SIP500260,F7000408,3000.00,25,2025-04-06,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500261,F7000410,10000.00,15,2025-01-17,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500262,F7000411,2500.00,25,2025-12-15,2026-04-15,UPI AutoPay,Coastal Bank,Cancelled,Branch
+SIP500263,F7000412,5000.00,10,2026-02-18,2026-06-18,UPI AutoPay,Union Co-operative Bank,Completed,Distributor Platform
+SIP500264,F7000413,10000.00,1,2026-03-17,2026-09-20,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP500265,F7000414,5000.00,1,2026-01-18,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500266,F7000415,10000.00,5,2026-06-19,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP500267,F7000416,5000.00,1,2025-03-08,2026-06-07,UPI AutoPay,Union Co-operative Bank,Completed,Branch
+SIP500268,F7000418,15000.00,1,2025-09-15,,NACH,Union Co-operative Bank,Paused,Website
+SIP500269,F7000420,15000.00,15,2025-11-27,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500270,F7000421,1000.00,5,2025-05-11,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500271,F7000424,10000.00,15,2025-12-16,,NACH,Harbour Bank,Active,Mobile App
+SIP500272,F7000426,1000.00,20,2025-12-08,,NACH,Metro City Bank,Paused,Website
+SIP500273,F7000428,2500.00,15,2025-07-23,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500274,F7000429,3000.00,1,2025-06-16,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500275,F7000430,1000.00,25,2025-07-29,,NACH,Coastal Bank,Active,Branch
+SIP500276,F7000431,2500.00,5,2026-04-06,2026-09-18,UPI AutoPay,Harbour Bank,Completed,Website
+SIP500277,F7000435,1000.00,25,2025-04-27,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500278,F7000436,15000.00,25,2026-06-13,,NACH,Harbour Bank,Active,Website
+SIP500279,F7000437,10000.00,10,2025-06-11,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500280,F7000438,3000.00,10,2025-06-12,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500281,F7000439,1000.00,1,2025-03-17,,NACH,Coastal Bank,Active,Mobile App
+SIP500282,F7000440,2500.00,5,2026-06-09,,NACH,Coastal Bank,Active,Website
+SIP500283,F7000441,15000.00,1,2026-05-27,,NACH,Northern Trust Bank,Paused,Distributor Platform
+SIP500284,F7000442,2500.00,5,2026-05-14,2026-11-25,UPI AutoPay,Metro City Bank,Cancelled,Mobile App
+SIP500285,F7000443,1000.00,10,2025-09-25,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500286,F7000444,2000.00,25,2025-11-07,2026-07-22,UPI AutoPay,Northern Trust Bank,Completed,Mobile App
+SIP500287,F7000445,10000.00,5,2025-04-03,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500288,F7000447,10000.00,20,2026-05-17,,NACH,Northern Trust Bank,Active,Website
+SIP500289,F7000448,1000.00,5,2026-02-27,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500290,F7000449,2500.00,25,2026-03-19,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500291,F7000450,3000.00,1,2025-05-12,2026-10-03,NACH,Coastal Bank,Completed,Website
+SIP500292,F7000451,5000.00,25,2025-12-08,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500293,F7000452,1000.00,1,2025-08-25,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500294,F7000454,1000.00,5,2025-06-07,,NACH,Coastal Bank,Active,Mobile App
+SIP500295,F7000456,15000.00,5,2025-07-16,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500296,F7000458,2000.00,5,2025-07-26,,NACH,Northern Trust Bank,Active,Branch
+SIP500297,F7000459,3000.00,20,2025-12-14,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500298,F7000460,5000.00,20,2026-01-30,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500299,F7000461,1000.00,5,2025-01-30,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500300,F7000462,3000.00,25,2026-02-10,,NACH,Northern Trust Bank,Active,Website
+SIP500301,F7000463,2500.00,1,2025-10-26,2026-09-27,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP500302,F7000464,15000.00,15,2025-03-16,2026-10-12,UPI AutoPay,Metro City Bank,Cancelled,Mobile App
+SIP500303,F7000465,2000.00,5,2025-05-01,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500304,F7000466,15000.00,20,2025-10-29,2026-11-25,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP500305,F7000468,15000.00,10,2026-03-18,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500306,F7000469,2500.00,25,2025-09-03,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500307,F7000472,2000.00,1,2026-04-05,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Website
+SIP500308,F7000473,1000.00,1,2025-03-14,2026-06-04,UPI AutoPay,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500309,F7000474,3000.00,1,2025-08-31,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500310,F7000475,1000.00,15,2025-11-02,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Website
+SIP500311,F7000476,3000.00,15,2025-09-08,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500312,F7000477,1000.00,5,2025-04-03,,NACH,Harbour Bank,Active,Mobile App
+SIP500313,F7000478,1000.00,25,2026-06-24,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500314,F7000479,15000.00,10,2025-04-14,,NACH,Metro City Bank,Active,Mobile App
+SIP500315,F7000480,1000.00,1,2026-03-11,,NACH,Coastal Bank,Active,Mobile App
+SIP500316,F7000481,3000.00,15,2026-05-11,2026-09-27,UPI AutoPay,Coastal Bank,Completed,Website
+SIP500317,F7000484,3000.00,5,2025-10-09,,NACH,Union Co-operative Bank,Active,Branch
+SIP500318,F7000486,15000.00,1,2025-06-27,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500319,F7000487,10000.00,15,2026-03-27,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500320,F7000489,2000.00,5,2026-05-09,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500321,F7000491,1000.00,5,2025-01-29,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500322,F7000493,2000.00,5,2025-07-20,2026-05-19,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500323,F7000494,2500.00,5,2026-02-27,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500324,F7000496,3000.00,10,2025-09-27,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500325,F7000497,5000.00,25,2025-03-23,2025-11-11,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500326,F7000498,1000.00,25,2025-04-10,2025-10-12,UPI AutoPay,Metro City Bank,Completed,Distributor Platform
+SIP500327,F7000500,10000.00,25,2025-08-01,2026-11-25,UPI AutoPay,Metro City Bank,Cancelled,Website
+SIP500328,F7000501,5000.00,10,2025-11-26,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500329,F7000503,1000.00,1,2026-03-01,,UPI AutoPay,Coastal Bank,Paused,Website
+SIP500330,F7000504,500.00,1,2025-07-26,,NACH,Coastal Bank,Active,Mobile App
+SIP500331,F7000505,15000.00,20,2025-02-22,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500332,F7000506,10000.00,5,2025-10-16,,NACH,Union Co-operative Bank,Active,Website
+SIP500333,F7000507,2500.00,25,2025-03-23,2026-05-12,UPI AutoPay,Coastal Bank,Cancelled,Branch
+SIP500334,F7000508,1000.00,5,2026-04-08,2026-11-25,NACH,Coastal Bank,Cancelled,Mobile App
+SIP500335,F7000509,3000.00,15,2026-03-24,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500336,F7000510,10000.00,10,2025-08-03,,NACH,Northern Trust Bank,Active,Branch
+SIP500337,F7000512,2000.00,5,2025-02-06,,NACH,Metro City Bank,Active,Mobile App
+SIP500338,F7000513,500.00,5,2025-03-16,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500339,F7000515,2000.00,20,2026-04-22,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500340,F7000516,500.00,20,2025-11-25,2026-07-29,NACH,Metro City Bank,Cancelled,Mobile App
+SIP500341,F7000517,1000.00,20,2025-12-02,2026-07-28,NACH,Harbour Bank,Completed,Mobile App
+SIP500342,F7000518,15000.00,15,2025-05-11,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500343,F7000519,2500.00,5,2025-10-17,2026-08-14,UPI AutoPay,Coastal Bank,Cancelled,Website
+SIP500344,F7000520,1000.00,20,2025-09-18,,NACH,Metro City Bank,Active,Branch
+SIP500345,F7000521,2000.00,1,2025-12-25,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500346,F7000522,500.00,1,2025-10-04,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500347,F7000523,2500.00,15,2025-07-27,2026-11-25,UPI AutoPay,Harbour Bank,Completed,Distributor Platform
+SIP500348,F7000525,2500.00,10,2026-02-04,,UPI AutoPay,Coastal Bank,Paused,Branch
+SIP500349,F7000526,1000.00,5,2025-08-24,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500350,F7000527,15000.00,25,2025-10-22,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500351,F7000528,10000.00,1,2025-02-07,,NACH,Coastal Bank,Active,Website
+SIP500352,F7000532,1000.00,1,2025-10-07,2026-09-22,NACH,Union Co-operative Bank,Completed,Mobile App
+SIP500353,F7000534,10000.00,20,2025-03-27,,NACH,Metro City Bank,Paused,Website
+SIP500354,F7000535,10000.00,5,2026-04-30,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500355,F7000536,3000.00,5,2025-03-21,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500356,F7000537,15000.00,25,2026-02-25,2026-09-28,UPI AutoPay,Coastal Bank,Cancelled,Website
+SIP500357,F7000538,1000.00,5,2026-06-25,2026-11-25,NACH,Coastal Bank,Cancelled,Distributor Platform
+SIP500358,F7000539,10000.00,5,2025-03-14,2025-12-15,UPI AutoPay,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500359,F7000540,3000.00,20,2026-04-18,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500360,F7000541,1000.00,25,2026-06-07,2026-11-23,NACH,Harbour Bank,Cancelled,Distributor Platform
+SIP500361,F7000542,1000.00,10,2025-08-11,,NACH,Coastal Bank,Active,Website
+SIP500362,F7000543,3000.00,25,2025-05-01,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500363,F7000544,5000.00,5,2025-02-15,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500364,F7000546,1000.00,1,2025-03-08,2026-08-18,NACH,Northern Trust Bank,Completed,Distributor Platform
+SIP500365,F7000548,1000.00,5,2025-05-18,,NACH,Coastal Bank,Active,Mobile App
+SIP500366,F7000549,3000.00,10,2025-05-29,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500367,F7000550,5000.00,10,2025-03-29,2026-08-05,NACH,Coastal Bank,Completed,Distributor Platform
+SIP500368,F7000553,3000.00,5,2025-03-12,,NACH,Northern Trust Bank,Active,Website
+SIP500369,F7000554,1000.00,15,2025-06-06,2026-04-27,UPI AutoPay,Harbour Bank,Cancelled,Mobile App
+SIP500370,F7000555,10000.00,5,2026-04-08,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500371,F7000557,2000.00,5,2025-08-17,2026-02-04,UPI AutoPay,Metro City Bank,Cancelled,Distributor Platform
+SIP500372,F7000559,2500.00,25,2025-11-17,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500373,F7000560,5000.00,10,2026-03-30,2026-11-25,UPI AutoPay,Harbour Bank,Cancelled,Distributor Platform
+SIP500374,F7000563,1000.00,15,2025-08-27,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500375,F7000564,5000.00,1,2026-04-23,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500376,F7000565,2500.00,1,2025-10-14,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500377,F7000567,15000.00,15,2026-05-10,,NACH,Northern Trust Bank,Active,Branch
+SIP500378,F7000570,10000.00,25,2025-05-30,,NACH,Metro City Bank,Active,Website
+SIP500379,F7000571,1000.00,20,2025-02-27,,NACH,Harbour Bank,Active,Website
+SIP500380,F7000573,5000.00,25,2025-08-16,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500381,F7000574,1000.00,25,2025-06-21,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500382,F7000575,10000.00,15,2026-03-10,2026-11-25,NACH,Coastal Bank,Completed,Distributor Platform
+SIP500383,F7000576,15000.00,15,2025-03-13,,NACH,Metro City Bank,Active,Mobile App
+SIP500384,F7000578,15000.00,20,2025-11-16,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500385,F7000579,10000.00,25,2025-01-24,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500386,F7000580,500.00,10,2025-08-07,,NACH,Metro City Bank,Active,Branch
+SIP500387,F7000581,5000.00,5,2026-05-22,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500388,F7000582,10000.00,20,2025-10-28,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500389,F7000583,15000.00,20,2025-03-02,,UPI AutoPay,Harbour Bank,Paused,Distributor Platform
+SIP500390,F7000584,10000.00,5,2025-06-24,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500391,F7000586,1000.00,1,2025-09-25,2026-02-11,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP500392,F7000587,2500.00,10,2025-04-06,,NACH,Union Co-operative Bank,Active,Branch
+SIP500393,F7000590,5000.00,10,2026-04-20,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500394,F7000592,1000.00,1,2026-04-03,,NACH,Harbour Bank,Active,Website
+SIP500395,F7000593,3000.00,1,2025-08-21,,NACH,Coastal Bank,Active,Website
+SIP500396,F7000594,1000.00,20,2025-05-17,,NACH,Union Co-operative Bank,Active,Branch
+SIP500397,F7000595,3000.00,5,2025-12-06,,NACH,Union Co-operative Bank,Active,Branch
+SIP500398,F7000596,5000.00,5,2026-01-30,,NACH,Coastal Bank,Active,Website
+SIP500399,F7000597,15000.00,25,2025-07-19,,NACH,Coastal Bank,Active,Mobile App
+SIP500400,F7000599,2000.00,1,2025-06-03,2026-04-14,NACH,Coastal Bank,Cancelled,Mobile App
+SIP500401,F7000600,2500.00,5,2026-04-12,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500402,F7000601,10000.00,25,2025-09-14,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500403,F7000602,10000.00,1,2026-03-25,,NACH,Union Co-operative Bank,Active,Website
+SIP500404,F7000603,2000.00,20,2025-10-20,2026-06-22,NACH,Coastal Bank,Cancelled,Website
+SIP500405,F7000605,10000.00,10,2026-06-22,,NACH,Harbour Bank,Active,Website
+SIP500406,F7000608,5000.00,1,2025-06-09,2026-05-31,NACH,Union Co-operative Bank,Cancelled,Mobile App
+SIP500407,F7000609,15000.00,1,2025-10-18,,NACH,Northern Trust Bank,Active,Website
+SIP500408,F7000610,3000.00,20,2025-05-06,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP500409,F7000611,1000.00,10,2025-03-21,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500410,F7000612,15000.00,15,2026-04-13,,NACH,Harbour Bank,Active,Branch
+SIP500411,F7000614,2500.00,1,2025-12-05,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500412,F7000615,1000.00,1,2025-06-28,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500413,F7000616,10000.00,10,2026-04-08,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500414,F7000617,1000.00,1,2025-05-07,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500415,F7000619,5000.00,10,2026-01-29,,NACH,Coastal Bank,Active,Mobile App
+SIP500416,F7000620,10000.00,15,2025-03-17,,NACH,Union Co-operative Bank,Active,Website
+SIP500417,F7000621,10000.00,15,2025-09-14,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500418,F7000622,2000.00,15,2026-03-15,,NACH,Northern Trust Bank,Active,Branch
+SIP500419,F7000624,15000.00,20,2025-11-05,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500420,F7000625,2500.00,15,2026-03-28,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500421,F7000626,1000.00,25,2026-01-25,,NACH,Metro City Bank,Active,Branch
+SIP500422,F7000627,10000.00,10,2026-03-17,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP500423,F7000628,500.00,1,2025-03-12,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500424,F7000629,2000.00,15,2025-04-29,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500425,F7000630,15000.00,25,2025-11-16,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500426,F7000633,2500.00,15,2025-04-12,,NACH,Coastal Bank,Active,Branch
+SIP500427,F7000634,1000.00,20,2025-02-28,,NACH,Northern Trust Bank,Paused,Branch
+SIP500428,F7000635,2500.00,10,2026-03-05,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500429,F7000638,1000.00,20,2026-03-12,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500430,F7000639,2500.00,15,2026-02-28,,NACH,Harbour Bank,Active,Website
+SIP500431,F7000640,10000.00,5,2026-02-18,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500432,F7000641,2500.00,25,2025-09-19,2026-11-25,UPI AutoPay,Union Co-operative Bank,Completed,Distributor Platform
+SIP500433,F7000642,5000.00,5,2026-06-04,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500434,F7000643,5000.00,15,2025-07-18,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500435,F7000644,1000.00,1,2025-09-08,,NACH,Harbour Bank,Active,Mobile App
+SIP500436,F7000646,2000.00,25,2026-04-19,2026-11-25,NACH,Union Co-operative Bank,Completed,Website
+SIP500437,F7000647,10000.00,15,2025-03-17,,NACH,Harbour Bank,Active,Mobile App
+SIP500438,F7000650,2000.00,1,2025-12-22,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500439,F7000651,1000.00,20,2025-05-03,,NACH,Union Co-operative Bank,Active,Branch
+SIP500440,F7000652,2500.00,1,2026-06-03,,NACH,Harbour Bank,Active,Website
+SIP500441,F7000655,2000.00,10,2025-09-30,2026-07-16,UPI AutoPay,Coastal Bank,Cancelled,Branch
+SIP500442,F7000656,10000.00,20,2025-05-06,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500443,F7000657,10000.00,5,2025-06-01,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500444,F7000658,15000.00,15,2025-11-23,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500445,F7000662,2000.00,25,2026-03-06,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500446,F7000663,2500.00,5,2025-04-17,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500447,F7000664,1000.00,10,2025-11-03,,NACH,Harbour Bank,Active,Website
+SIP500448,F7000666,1000.00,10,2025-12-03,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500449,F7000670,2000.00,25,2026-05-22,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Mobile App
+SIP500450,F7000672,2500.00,1,2026-04-02,,NACH,Harbour Bank,Active,Website
+SIP500451,F7000673,3000.00,1,2025-09-25,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500452,F7000675,3000.00,25,2025-10-05,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500453,F7000677,15000.00,20,2026-03-23,2026-08-15,NACH,Coastal Bank,Cancelled,Website
+SIP500454,F7000678,15000.00,15,2025-11-24,,NACH,Coastal Bank,Active,Branch
+SIP500455,F7000679,1000.00,25,2026-03-08,,NACH,Coastal Bank,Active,Branch
+SIP500456,F7000680,1000.00,15,2025-11-06,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500457,F7000682,10000.00,25,2025-10-22,,NACH,Metro City Bank,Active,Branch
+SIP500458,F7000683,15000.00,10,2026-01-03,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500459,F7000685,5000.00,1,2025-09-27,,NACH,Coastal Bank,Active,Website
+SIP500460,F7000687,10000.00,25,2025-12-20,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500461,F7000689,3000.00,15,2025-12-04,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500462,F7000690,1000.00,10,2025-04-08,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500463,F7000692,1000.00,15,2026-03-01,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500464,F7000694,2500.00,20,2025-10-04,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500465,F7000695,15000.00,1,2025-04-02,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500466,F7000697,3000.00,10,2026-05-12,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500467,F7000698,5000.00,15,2026-06-05,,NACH,Coastal Bank,Paused,Distributor Platform
+SIP500468,F7000699,2500.00,20,2025-08-10,,NACH,Northern Trust Bank,Active,Branch
+SIP500469,F7000702,3000.00,5,2025-06-26,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500470,F7000703,15000.00,5,2025-05-31,,UPI AutoPay,Harbour Bank,Paused,Distributor Platform
+SIP500471,F7000704,5000.00,10,2025-02-04,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500472,F7000706,1000.00,10,2025-08-14,2026-11-25,NACH,Metro City Bank,Cancelled,Website
+SIP500473,F7000708,2000.00,20,2026-03-06,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500474,F7000709,3000.00,5,2026-03-14,,NACH,Harbour Bank,Active,Branch
+SIP500475,F7000710,10000.00,25,2025-09-11,2026-05-16,NACH,Northern Trust Bank,Completed,Branch
+SIP500476,F7000713,2500.00,5,2025-09-02,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500477,F7000714,500.00,15,2026-03-08,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500478,F7000716,10000.00,5,2026-03-30,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500479,F7000717,1000.00,1,2026-06-28,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500480,F7000718,1000.00,15,2025-11-18,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500481,F7000720,5000.00,25,2026-01-06,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500482,F7000721,5000.00,1,2025-06-09,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500483,F7000722,3000.00,1,2025-12-07,,NACH,Harbour Bank,Active,Mobile App
+SIP500484,F7000723,1000.00,15,2025-07-23,,NACH,Coastal Bank,Paused,Branch
+SIP500485,F7000724,1000.00,1,2025-09-17,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500486,F7000725,1000.00,20,2025-11-05,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500487,F7000726,15000.00,1,2025-03-07,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500488,F7000727,10000.00,1,2026-02-23,,NACH,Northern Trust Bank,Active,Website
+SIP500489,F7000728,10000.00,1,2025-02-08,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500490,F7000729,10000.00,10,2025-03-05,2026-05-13,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500491,F7000730,2500.00,10,2026-03-24,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500492,F7000732,10000.00,1,2025-05-29,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500493,F7000733,1000.00,15,2026-03-23,,UPI AutoPay,Northern Trust Bank,Paused,Website
+SIP500494,F7000734,2000.00,5,2025-09-30,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500495,F7000735,5000.00,20,2026-05-26,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP500496,F7000736,5000.00,10,2025-12-02,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500497,F7000737,5000.00,15,2025-11-27,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500498,F7000738,5000.00,5,2025-08-24,,NACH,Northern Trust Bank,Active,Website
+SIP500499,F7000739,3000.00,25,2025-01-28,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500500,F7000740,15000.00,1,2025-03-25,,NACH,Harbour Bank,Paused,Mobile App
+SIP500501,F7000741,3000.00,25,2025-08-05,,NACH,Harbour Bank,Active,Branch
+SIP500502,F7000742,1000.00,25,2025-10-05,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500503,F7000743,3000.00,10,2026-04-29,2026-08-27,UPI AutoPay,Harbour Bank,Completed,Website
+SIP500504,F7000744,2500.00,1,2025-03-31,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500505,F7000748,15000.00,25,2025-09-10,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500506,F7000749,5000.00,1,2026-02-23,,NACH,Northern Trust Bank,Active,Website
+SIP500507,F7000750,2500.00,25,2025-10-17,,NACH,Metro City Bank,Active,Website
+SIP500508,F7000751,3000.00,5,2026-03-20,2026-10-24,NACH,Coastal Bank,Cancelled,Distributor Platform
+SIP500509,F7000754,1000.00,5,2025-06-03,2025-12-04,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP500510,F7000755,3000.00,10,2025-07-23,,NACH,Northern Trust Bank,Active,Website
+SIP500511,F7000756,2000.00,20,2025-07-01,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500512,F7000759,2500.00,5,2025-03-21,,NACH,Harbour Bank,Active,Website
+SIP500513,F7000760,15000.00,25,2025-12-18,,NACH,Union Co-operative Bank,Active,Branch
+SIP500514,F7000761,500.00,10,2025-12-19,,NACH,Harbour Bank,Active,Website
+SIP500515,F7000762,15000.00,25,2026-03-31,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500516,F7000763,5000.00,10,2026-06-28,,NACH,Coastal Bank,Active,Branch
+SIP500517,F7000764,5000.00,20,2025-07-13,,NACH,Coastal Bank,Active,Mobile App
+SIP500518,F7000766,15000.00,10,2025-02-10,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500519,F7000768,2000.00,10,2025-12-03,,NACH,Metro City Bank,Active,Mobile App
+SIP500520,F7000770,3000.00,15,2025-09-07,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500521,F7000771,15000.00,5,2025-03-08,,NACH,Coastal Bank,Active,Mobile App
+SIP500522,F7000772,3000.00,25,2026-01-01,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500523,F7000773,2500.00,20,2025-12-12,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500524,F7000774,3000.00,10,2026-01-31,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500525,F7000776,1000.00,5,2025-10-11,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500526,F7000777,1000.00,1,2025-09-14,,NACH,Northern Trust Bank,Active,Website
+SIP500527,F7000778,3000.00,20,2025-08-07,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500528,F7000779,1000.00,20,2025-04-11,,NACH,Harbour Bank,Active,Website
+SIP500529,F7000781,10000.00,5,2025-03-02,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500530,F7000784,5000.00,20,2025-02-04,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500531,F7000786,3000.00,25,2025-09-16,2026-07-14,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500532,F7000787,1000.00,1,2025-04-14,2026-09-01,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500533,F7000788,1000.00,25,2025-07-11,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500534,F7000789,5000.00,15,2025-05-01,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500535,F7000792,500.00,20,2026-01-09,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500536,F7000794,10000.00,25,2025-06-11,2026-11-21,NACH,Northern Trust Bank,Cancelled,Branch
+SIP500537,F7000795,10000.00,5,2026-05-09,,NACH,Northern Trust Bank,Active,Website
+SIP500538,F7000796,2000.00,5,2025-06-19,,NACH,Harbour Bank,Active,Branch
+SIP500539,F7000797,10000.00,20,2025-06-06,,NACH,Metro City Bank,Active,Website
+SIP500540,F7000799,5000.00,25,2025-04-06,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP500541,F7000801,10000.00,15,2025-02-03,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500542,F7000803,15000.00,15,2025-08-18,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500543,F7000804,10000.00,20,2025-06-30,,NACH,Metro City Bank,Paused,Distributor Platform
+SIP500544,F7000805,2500.00,5,2025-04-16,,NACH,Coastal Bank,Active,Branch
+SIP500545,F7000807,5000.00,1,2025-11-21,,NACH,Metro City Bank,Active,Mobile App
+SIP500546,F7000808,500.00,15,2026-03-05,,NACH,Union Co-operative Bank,Active,Branch
+SIP500547,F7000809,1000.00,1,2026-01-25,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500548,F7000812,500.00,15,2025-08-31,,NACH,Harbour Bank,Active,Branch
+SIP500549,F7000813,10000.00,15,2025-05-05,,NACH,Coastal Bank,Active,Mobile App
+SIP500550,F7000814,2000.00,1,2026-04-23,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500551,F7000815,1000.00,5,2025-09-22,2026-05-15,UPI AutoPay,Harbour Bank,Cancelled,Mobile App
+SIP500552,F7000817,2000.00,5,2026-01-31,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500553,F7000818,15000.00,1,2025-03-27,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500554,F7000819,1000.00,1,2025-11-20,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500555,F7000820,3000.00,5,2025-05-28,,NACH,Metro City Bank,Active,Mobile App
+SIP500556,F7000821,2000.00,1,2025-06-26,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500557,F7000822,3000.00,15,2025-10-27,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500558,F7000823,15000.00,15,2025-08-10,,NACH,Northern Trust Bank,Active,Website
+SIP500559,F7000824,500.00,1,2025-02-22,,NACH,Coastal Bank,Active,Website
+SIP500560,F7000827,15000.00,20,2026-05-13,2026-11-25,NACH,Coastal Bank,Completed,Mobile App
+SIP500561,F7000828,5000.00,5,2025-09-16,,NACH,Coastal Bank,Active,Branch
+SIP500562,F7000829,3000.00,1,2025-11-04,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500563,F7000830,2000.00,1,2025-08-08,,UPI AutoPay,Union Co-operative Bank,Paused,Branch
+SIP500564,F7000832,1000.00,5,2025-08-06,,NACH,Coastal Bank,Active,Mobile App
+SIP500565,F7000833,2500.00,1,2025-11-27,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500566,F7000834,5000.00,5,2025-02-07,,NACH,Harbour Bank,Active,Website
+SIP500567,F7000836,5000.00,5,2025-06-08,,NACH,Coastal Bank,Active,Website
+SIP500568,F7000837,1000.00,25,2025-12-21,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500569,F7000838,1000.00,5,2026-06-07,,NACH,Northern Trust Bank,Active,Website
+SIP500570,F7000839,5000.00,10,2025-12-17,2026-11-25,NACH,Northern Trust Bank,Cancelled,Branch
+SIP500571,F7000841,3000.00,10,2025-03-15,2026-08-27,NACH,Metro City Bank,Cancelled,Distributor Platform
+SIP500572,F7000842,1000.00,1,2025-02-06,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500573,F7000844,2000.00,10,2026-05-06,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500574,F7000845,500.00,20,2025-06-14,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500575,F7000846,10000.00,25,2025-12-29,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500576,F7000849,5000.00,1,2026-03-07,2026-11-25,NACH,Harbour Bank,Cancelled,Website
+SIP500577,F7000852,15000.00,10,2025-09-28,,NACH,Coastal Bank,Active,Mobile App
+SIP500578,F7000853,5000.00,25,2026-05-27,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500579,F7000854,15000.00,1,2025-12-06,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500580,F7000855,2500.00,1,2026-02-01,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500581,F7000857,1000.00,20,2025-04-05,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500582,F7000860,10000.00,10,2025-05-16,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500583,F7000862,15000.00,1,2025-10-25,,NACH,Harbour Bank,Active,Website
+SIP500584,F7000863,3000.00,20,2025-08-03,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500585,F7000864,1000.00,1,2025-11-07,2026-05-18,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500586,F7000866,3000.00,20,2025-02-23,,NACH,Coastal Bank,Active,Website
+SIP500587,F7000867,10000.00,10,2025-02-18,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500588,F7000869,5000.00,20,2025-09-08,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500589,F7000871,3000.00,15,2025-07-08,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500590,F7000873,15000.00,15,2026-04-10,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500591,F7000874,2500.00,20,2026-04-15,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500592,F7000875,1000.00,1,2025-10-01,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500593,F7000876,5000.00,10,2026-01-26,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500594,F7000877,3000.00,5,2025-10-17,,NACH,Union Co-operative Bank,Paused,Mobile App
+SIP500595,F7000878,5000.00,20,2025-06-03,2026-01-20,NACH,Union Co-operative Bank,Cancelled,Mobile App
+SIP500596,F7000879,2000.00,20,2025-12-05,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500597,F7000880,1000.00,1,2026-05-25,,NACH,Coastal Bank,Paused,Website
+SIP500598,F7000881,15000.00,25,2026-06-14,,NACH,Union Co-operative Bank,Active,Website
+SIP500599,F7000882,15000.00,25,2025-04-14,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500600,F7000883,10000.00,15,2025-12-19,2026-05-26,NACH,Metro City Bank,Completed,Website
+SIP500601,F7000884,2000.00,25,2026-03-06,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500602,F7000888,15000.00,10,2025-04-15,2026-09-29,NACH,Union Co-operative Bank,Cancelled,Website
+SIP500603,F7000889,10000.00,15,2025-07-23,,UPI AutoPay,Metro City Bank,Paused,Distributor Platform
+SIP500604,F7000890,2500.00,10,2025-08-16,,NACH,Harbour Bank,Active,Mobile App
+SIP500605,F7000891,1000.00,15,2025-09-17,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500606,F7000892,500.00,1,2025-10-26,2026-11-25,UPI AutoPay,Coastal Bank,Cancelled,Website
+SIP500607,F7000893,3000.00,20,2025-11-06,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500608,F7000894,10000.00,10,2025-02-11,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500609,F7000895,5000.00,1,2025-08-10,,NACH,Coastal Bank,Active,Branch
+SIP500610,F7000896,2500.00,10,2025-09-24,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500611,F7000897,10000.00,1,2026-01-11,,NACH,Coastal Bank,Paused,Distributor Platform
+SIP500612,F7000898,10000.00,5,2026-04-15,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500613,F7000900,1000.00,1,2026-04-19,2026-10-12,UPI AutoPay,Coastal Bank,Cancelled,Branch
+SIP500614,F7000901,2500.00,15,2025-02-12,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500615,F7000902,10000.00,15,2025-04-28,2026-02-12,NACH,Harbour Bank,Cancelled,Website
+SIP500616,F7000905,15000.00,5,2025-10-20,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500617,F7000909,1000.00,5,2025-09-01,,NACH,Harbour Bank,Paused,Distributor Platform
+SIP500618,F7000911,3000.00,1,2026-01-08,,NACH,Harbour Bank,Active,Branch
+SIP500619,F7000914,5000.00,1,2026-02-13,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500620,F7000915,500.00,20,2025-11-08,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500621,F7000916,1000.00,5,2025-12-18,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500622,F7000917,5000.00,20,2025-09-13,,NACH,Northern Trust Bank,Active,Branch
+SIP500623,F7000919,15000.00,1,2026-06-16,,NACH,Metro City Bank,Active,Website
+SIP500624,F7000921,5000.00,1,2025-08-28,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500625,F7000922,3000.00,10,2025-07-03,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500626,F7000924,3000.00,25,2026-06-02,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500627,F7000926,1000.00,10,2025-10-12,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500628,F7000927,1000.00,1,2025-09-21,2026-02-02,UPI AutoPay,Metro City Bank,Cancelled,Branch
+SIP500629,F7000929,5000.00,15,2025-09-08,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500630,F7000930,2000.00,1,2025-04-09,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500631,F7000932,5000.00,5,2025-06-24,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500632,F7000933,15000.00,25,2025-01-16,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500633,F7000934,5000.00,15,2025-04-25,,NACH,Metro City Bank,Active,Branch
+SIP500634,F7000935,500.00,10,2026-05-07,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500635,F7000936,10000.00,25,2025-10-22,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500636,F7000937,500.00,1,2025-09-15,,NACH,Coastal Bank,Active,Mobile App
+SIP500637,F7000938,1000.00,25,2025-10-10,2026-11-25,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500638,F7000939,500.00,1,2026-06-08,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500639,F7000942,2000.00,25,2025-01-12,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500640,F7000943,5000.00,25,2025-12-27,,NACH,Northern Trust Bank,Active,Branch
+SIP500641,F7000946,2500.00,10,2025-03-14,,NACH,Coastal Bank,Paused,Distributor Platform
+SIP500642,F7000949,10000.00,20,2025-10-16,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500643,F7000951,2000.00,25,2025-09-25,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500644,F7000952,5000.00,10,2025-05-28,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500645,F7000958,5000.00,1,2025-02-03,,NACH,Harbour Bank,Active,Branch
+SIP500646,F7000959,2500.00,5,2025-08-01,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500647,F7000961,5000.00,20,2025-03-02,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500648,F7000962,15000.00,10,2025-07-23,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500649,F7000964,10000.00,25,2025-03-02,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500650,F7000965,5000.00,15,2026-01-27,,NACH,Coastal Bank,Active,Mobile App
+SIP500651,F7000966,2000.00,5,2026-03-19,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500652,F7000968,15000.00,20,2025-04-27,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500653,F7000969,10000.00,15,2025-08-12,,NACH,Coastal Bank,Active,Branch
+SIP500654,F7000971,5000.00,20,2025-02-17,,NACH,Coastal Bank,Active,Branch
+SIP500655,F7000972,15000.00,25,2025-03-06,,NACH,Northern Trust Bank,Active,Branch
+SIP500656,F7000974,15000.00,15,2026-04-05,,NACH,Coastal Bank,Active,Mobile App
+SIP500657,F7000975,10000.00,15,2025-08-17,2026-03-11,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP500658,F7000977,1000.00,10,2026-01-25,,UPI AutoPay,Northern Trust Bank,Paused,Mobile App
+SIP500659,F7000978,5000.00,5,2025-09-07,,NACH,Northern Trust Bank,Active,Branch
+SIP500660,F7000979,10000.00,20,2026-02-20,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP500661,F7000983,2000.00,20,2025-07-17,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500662,F7000984,3000.00,10,2026-04-05,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500663,F7000986,1000.00,15,2025-12-11,,NACH,Metro City Bank,Active,Mobile App
+SIP500664,F7000987,10000.00,15,2025-02-17,,NACH,Coastal Bank,Active,Branch
+SIP500665,F7000988,10000.00,5,2026-02-26,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500666,F7000991,10000.00,15,2026-05-20,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500667,F7000992,10000.00,15,2026-02-13,,NACH,Metro City Bank,Active,Branch
+SIP500668,F7000998,2000.00,5,2026-03-15,,NACH,Northern Trust Bank,Active,Branch
+SIP500669,F7000999,10000.00,1,2025-07-10,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500670,F7001000,2000.00,5,2026-04-22,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500671,F7001002,500.00,1,2025-08-24,,NACH,Coastal Bank,Active,Website
+SIP500672,F7001005,5000.00,1,2025-01-26,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500673,F7001006,500.00,10,2026-06-30,,NACH,Coastal Bank,Active,Branch
+SIP500674,F7001007,10000.00,1,2025-12-13,,NACH,Harbour Bank,Active,Branch
+SIP500675,F7001008,1000.00,15,2025-05-15,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500676,F7001009,1000.00,5,2025-10-16,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500677,F7001012,1000.00,15,2026-04-21,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500678,F7001013,2500.00,25,2026-06-08,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500679,F7001014,2500.00,1,2026-04-29,2026-10-28,UPI AutoPay,Northern Trust Bank,Cancelled,Website
+SIP500680,F7001015,2500.00,25,2025-11-12,,UPI AutoPay,Union Co-operative Bank,Paused,Branch
+SIP500681,F7001016,2500.00,25,2026-04-23,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500682,F7001017,10000.00,25,2025-09-22,2026-04-20,UPI AutoPay,Northern Trust Bank,Cancelled,Branch
+SIP500683,F7001018,1000.00,20,2026-03-25,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500684,F7001019,1000.00,1,2025-07-28,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500685,F7001020,1000.00,25,2025-10-03,,NACH,Coastal Bank,Active,Mobile App
+SIP500686,F7001021,3000.00,25,2026-05-11,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500687,F7001022,15000.00,25,2026-02-12,,NACH,Coastal Bank,Active,Branch
+SIP500688,F7001025,2500.00,25,2026-07-08,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500689,F7001026,2000.00,15,2025-05-27,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500690,F7001027,10000.00,10,2026-06-27,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500691,F7001029,10000.00,15,2025-11-03,,NACH,Northern Trust Bank,Active,Website
+SIP500692,F7001030,2000.00,15,2025-06-04,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500693,F7001031,1000.00,5,2025-10-13,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500694,F7001032,5000.00,25,2026-04-11,,NACH,Harbour Bank,Active,Mobile App
+SIP500695,F7001034,10000.00,15,2026-05-18,2026-11-25,NACH,Harbour Bank,Completed,Distributor Platform
+SIP500696,F7001035,2500.00,20,2025-04-19,,NACH,Union Co-operative Bank,Active,Website
+SIP500697,F7001036,15000.00,1,2025-04-10,2025-11-30,UPI AutoPay,Coastal Bank,Cancelled,Branch
+SIP500698,F7001037,2500.00,20,2026-05-29,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500699,F7001038,1000.00,1,2025-06-03,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500700,F7001039,3000.00,10,2025-02-22,,NACH,Coastal Bank,Active,Website
+SIP500701,F7001040,500.00,20,2025-11-12,,UPI AutoPay,Coastal Bank,Paused,Website
+SIP500702,F7001041,15000.00,5,2026-02-27,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500703,F7001043,15000.00,1,2025-11-27,,NACH,Coastal Bank,Active,Website
+SIP500704,F7001045,3000.00,1,2026-05-20,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500705,F7001047,2000.00,15,2025-10-09,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500706,F7001048,15000.00,25,2025-01-07,,NACH,Union Co-operative Bank,Active,Branch
+SIP500707,F7001049,3000.00,1,2025-09-09,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500708,F7001050,2500.00,10,2025-06-03,,NACH,Northern Trust Bank,Active,Website
+SIP500709,F7001051,2000.00,1,2025-08-16,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500710,F7001052,10000.00,10,2026-06-20,,NACH,Coastal Bank,Active,Website
+SIP500711,F7001053,15000.00,1,2026-01-17,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500712,F7001054,2500.00,5,2025-10-25,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500713,F7001056,10000.00,10,2026-02-08,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500714,F7001058,5000.00,10,2025-10-01,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500715,F7001059,10000.00,10,2025-03-31,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500716,F7001060,2500.00,10,2026-01-12,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500717,F7001063,3000.00,25,2026-06-23,,NACH,Metro City Bank,Active,Website
+SIP500718,F7001064,3000.00,15,2026-01-30,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500719,F7001065,15000.00,15,2025-06-15,,NACH,Coastal Bank,Active,Mobile App
+SIP500720,F7001066,2500.00,15,2025-07-06,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500721,F7001067,1000.00,15,2025-07-10,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500722,F7001070,5000.00,10,2026-05-03,2026-09-07,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500723,F7001071,5000.00,15,2025-07-04,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500724,F7001072,2500.00,1,2026-05-30,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500725,F7001076,10000.00,25,2025-04-07,,NACH,Harbour Bank,Paused,Distributor Platform
+SIP500726,F7001077,5000.00,1,2025-05-31,,NACH,Coastal Bank,Active,Mobile App
+SIP500727,F7001078,3000.00,10,2025-07-04,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500728,F7001079,3000.00,20,2025-10-10,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500729,F7001080,2500.00,1,2025-07-18,2026-11-25,NACH,Metro City Bank,Cancelled,Website
+SIP500730,F7001081,3000.00,1,2025-02-27,2025-12-08,UPI AutoPay,Union Co-operative Bank,Cancelled,Branch
+SIP500731,F7001082,2000.00,15,2025-02-12,2026-02-21,NACH,Northern Trust Bank,Cancelled,Branch
+SIP500732,F7001083,15000.00,25,2026-03-15,,NACH,Coastal Bank,Active,Mobile App
+SIP500733,F7001084,1000.00,5,2025-06-14,,NACH,Union Co-operative Bank,Paused,Mobile App
+SIP500734,F7001085,1000.00,25,2025-04-21,,NACH,Union Co-operative Bank,Active,Website
+SIP500735,F7001086,2000.00,15,2025-12-04,2026-11-25,NACH,Coastal Bank,Completed,Mobile App
+SIP500736,F7001087,3000.00,20,2026-05-21,2026-11-25,NACH,Coastal Bank,Completed,Branch
+SIP500737,F7001088,3000.00,5,2025-01-12,2025-08-12,UPI AutoPay,Coastal Bank,Completed,Distributor Platform
+SIP500738,F7001090,500.00,1,2026-04-07,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500739,F7001091,2500.00,20,2025-11-01,,NACH,Coastal Bank,Active,Mobile App
+SIP500740,F7001092,1000.00,25,2025-12-16,2026-11-25,NACH,Metro City Bank,Completed,Website
+SIP500741,F7001093,1000.00,10,2025-11-08,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500742,F7001095,1000.00,15,2025-03-11,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500743,F7001098,1000.00,5,2025-05-15,,NACH,Union Co-operative Bank,Paused,Distributor Platform
+SIP500744,F7001099,5000.00,10,2026-05-16,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500745,F7001100,15000.00,1,2025-12-02,,NACH,Harbour Bank,Active,Branch
+SIP500746,F7001101,1000.00,1,2025-08-01,2026-05-16,UPI AutoPay,Harbour Bank,Cancelled,Distributor Platform
+SIP500747,F7001104,2000.00,15,2025-09-12,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500748,F7001105,1000.00,10,2025-05-07,,NACH,Coastal Bank,Active,Website
+SIP500749,F7001109,3000.00,25,2026-07-05,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500750,F7001111,1000.00,25,2026-05-11,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500751,F7001112,2000.00,25,2026-06-10,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500752,F7001114,500.00,15,2026-05-30,,NACH,Union Co-operative Bank,Active,Website
+SIP500753,F7001115,2000.00,20,2025-12-03,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500754,F7001118,5000.00,10,2026-04-01,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500755,F7001123,2000.00,20,2025-10-25,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500756,F7001125,5000.00,20,2025-10-04,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500757,F7001126,2500.00,20,2025-02-12,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500758,F7001127,10000.00,5,2026-04-28,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500759,F7001129,15000.00,1,2025-12-02,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500760,F7001130,1000.00,10,2026-01-21,,NACH,Coastal Bank,Active,Branch
+SIP500761,F7001131,15000.00,10,2026-05-05,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500762,F7001133,1000.00,20,2026-03-07,,NACH,Coastal Bank,Paused,Distributor Platform
+SIP500763,F7001136,2500.00,1,2025-01-25,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500764,F7001137,10000.00,20,2025-07-04,2026-11-25,UPI AutoPay,Metro City Bank,Completed,Distributor Platform
+SIP500765,F7001138,1000.00,10,2025-05-04,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500766,F7001140,3000.00,10,2026-04-22,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500767,F7001141,1000.00,20,2025-12-06,2026-11-25,NACH,Metro City Bank,Cancelled,Branch
+SIP500768,F7001143,2500.00,20,2026-01-27,2026-11-25,NACH,Coastal Bank,Cancelled,Mobile App
+SIP500769,F7001144,5000.00,25,2026-02-06,,NACH,Metro City Bank,Paused,Distributor Platform
+SIP500770,F7001146,15000.00,1,2026-03-02,,NACH,Northern Trust Bank,Active,Branch
+SIP500771,F7001148,1000.00,15,2025-08-17,,NACH,Harbour Bank,Active,Branch
+SIP500772,F7001151,3000.00,5,2025-03-31,,NACH,Northern Trust Bank,Active,Branch
+SIP500773,F7001152,1000.00,1,2025-09-18,,NACH,Harbour Bank,Active,Website
+SIP500774,F7001154,2500.00,25,2025-10-31,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500775,F7001156,500.00,1,2025-12-24,2026-10-29,NACH,Coastal Bank,Cancelled,Distributor Platform
+SIP500776,F7001157,1000.00,20,2025-05-10,,NACH,Northern Trust Bank,Active,Branch
+SIP500777,F7001159,5000.00,15,2025-02-16,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500778,F7001160,2000.00,20,2026-04-18,,NACH,Coastal Bank,Active,Website
+SIP500779,F7001161,5000.00,1,2026-05-10,,NACH,Metro City Bank,Active,Website
+SIP500780,F7001162,10000.00,10,2025-06-01,2026-07-14,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP500781,F7001164,10000.00,20,2025-11-29,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500782,F7001165,10000.00,1,2026-07-14,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500783,F7001167,3000.00,15,2026-03-25,,NACH,Metro City Bank,Active,Branch
+SIP500784,F7001171,2500.00,20,2025-04-27,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500785,F7001172,1000.00,10,2026-06-21,,NACH,Coastal Bank,Active,Branch
+SIP500786,F7001173,2500.00,15,2025-03-07,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500787,F7001176,10000.00,15,2025-11-10,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500788,F7001177,1000.00,5,2025-02-07,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500789,F7001178,1000.00,1,2026-01-09,,UPI AutoPay,Harbour Bank,Paused,Distributor Platform
+SIP500790,F7001179,1000.00,20,2025-07-12,2026-06-28,NACH,Coastal Bank,Cancelled,Distributor Platform
+SIP500791,F7001180,3000.00,1,2025-05-25,2026-11-25,NACH,Coastal Bank,Completed,Branch
+SIP500792,F7001184,1000.00,20,2026-03-27,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500793,F7001185,1000.00,1,2026-01-16,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500794,F7001186,15000.00,1,2025-01-21,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500795,F7001187,3000.00,10,2026-05-30,2026-11-25,UPI AutoPay,Union Co-operative Bank,Completed,Distributor Platform
+SIP500796,F7001188,1000.00,10,2026-06-05,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500797,F7001189,3000.00,5,2025-09-05,,NACH,Harbour Bank,Paused,Mobile App
+SIP500798,F7001190,10000.00,15,2025-05-30,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500799,F7001191,2000.00,25,2025-04-21,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500800,F7001192,10000.00,5,2025-08-26,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500801,F7001193,2000.00,20,2026-07-07,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500802,F7001195,10000.00,20,2025-02-23,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500803,F7001197,5000.00,5,2025-03-22,,UPI AutoPay,Metro City Bank,Paused,Mobile App
+SIP500804,F7001198,5000.00,20,2026-02-28,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500805,F7001199,2500.00,1,2026-05-23,,NACH,Northern Trust Bank,Active,Branch
+SIP500806,F7001200,2000.00,1,2025-08-20,2026-11-25,NACH,Metro City Bank,Cancelled,Distributor Platform
+SIP500807,F7001202,5000.00,5,2026-01-05,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500808,F7001203,15000.00,5,2025-08-20,,NACH,Harbour Bank,Active,Mobile App
+SIP500809,F7001204,1000.00,10,2026-03-08,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500810,F7001205,15000.00,1,2025-08-05,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500811,F7001206,15000.00,1,2025-05-07,,NACH,Harbour Bank,Active,Website
+SIP500812,F7001210,2000.00,5,2025-12-19,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500813,F7001211,10000.00,20,2025-07-28,2026-09-23,UPI AutoPay,Metro City Bank,Cancelled,Mobile App
+SIP500814,F7001212,2500.00,10,2025-07-02,,NACH,Union Co-operative Bank,Active,Branch
+SIP500815,F7001213,1000.00,10,2025-07-14,,NACH,Coastal Bank,Active,Mobile App
+SIP500816,F7001214,5000.00,25,2025-12-22,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500817,F7001215,5000.00,15,2025-11-30,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP500818,F7001216,10000.00,20,2025-12-22,2026-10-31,UPI AutoPay,Union Co-operative Bank,Cancelled,Branch
+SIP500819,F7001217,5000.00,5,2025-10-31,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500820,F7001219,3000.00,5,2025-01-20,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500821,F7001220,5000.00,10,2025-12-16,,NACH,Union Co-operative Bank,Active,Branch
+SIP500822,F7001222,10000.00,1,2025-02-28,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500823,F7001223,2000.00,25,2025-09-23,,NACH,Northern Trust Bank,Active,Website
+SIP500824,F7001224,2000.00,20,2026-03-24,,NACH,Coastal Bank,Active,Mobile App
+SIP500825,F7001226,2500.00,1,2025-05-21,,NACH,Coastal Bank,Active,Mobile App
+SIP500826,F7001227,2500.00,10,2025-12-27,2026-06-24,NACH,Coastal Bank,Completed,Distributor Platform
+SIP500827,F7001228,2000.00,15,2026-02-27,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500828,F7001231,5000.00,5,2025-07-27,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500829,F7001233,3000.00,15,2026-04-17,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500830,F7001235,3000.00,10,2025-09-21,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500831,F7001237,1000.00,1,2025-02-18,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500832,F7001238,5000.00,1,2026-02-11,,NACH,Coastal Bank,Active,Mobile App
+SIP500833,F7001239,1000.00,1,2025-06-14,2026-05-22,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP500834,F7001240,2000.00,10,2025-03-01,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500835,F7001241,10000.00,25,2025-03-14,2026-04-18,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500836,F7001242,500.00,1,2025-09-21,,NACH,Metro City Bank,Active,Website
+SIP500837,F7001243,15000.00,5,2025-08-06,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500838,F7001244,5000.00,1,2025-03-28,,UPI AutoPay,Harbour Bank,Paused,Branch
+SIP500839,F7001246,2000.00,5,2025-05-22,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500840,F7001247,1000.00,15,2026-01-15,2026-06-08,UPI AutoPay,Coastal Bank,Cancelled,Mobile App
+SIP500841,F7001251,2500.00,25,2026-03-31,,NACH,Union Co-operative Bank,Active,Website
+SIP500842,F7001253,3000.00,15,2026-03-23,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500843,F7001254,5000.00,1,2025-09-27,2026-11-25,NACH,Harbour Bank,Completed,Mobile App
+SIP500844,F7001255,10000.00,25,2025-12-23,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500845,F7001256,3000.00,1,2025-03-09,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500846,F7001257,3000.00,10,2026-02-04,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500847,F7001261,10000.00,20,2025-11-02,,NACH,Union Co-operative Bank,Active,Branch
+SIP500848,F7001262,500.00,25,2025-09-02,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500849,F7001263,5000.00,5,2025-12-09,,NACH,Coastal Bank,Paused,Website
+SIP500850,F7001264,5000.00,1,2025-07-10,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500851,F7001267,2500.00,25,2025-05-27,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500852,F7001269,5000.00,20,2025-05-30,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500853,F7001270,3000.00,20,2026-01-08,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP500854,F7001271,3000.00,15,2025-02-08,,NACH,Metro City Bank,Active,Website
+SIP500855,F7001272,1000.00,5,2025-03-23,,NACH,Metro City Bank,Active,Distributor Platform
+SIP500856,F7001273,3000.00,25,2025-09-29,,NACH,Northern Trust Bank,Active,Branch
+SIP500857,F7001274,1000.00,1,2025-11-03,,NACH,Coastal Bank,Active,Branch
+SIP500858,F7001276,5000.00,5,2025-05-07,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500859,F7001277,5000.00,5,2025-09-16,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500860,F7001278,2500.00,10,2026-04-19,,NACH,Northern Trust Bank,Paused,Branch
+SIP500861,F7001279,2000.00,1,2025-11-16,,NACH,Coastal Bank,Paused,Website
+SIP500862,F7001281,3000.00,15,2025-10-21,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500863,F7001282,10000.00,25,2026-05-01,,NACH,Coastal Bank,Active,Mobile App
+SIP500864,F7001283,5000.00,25,2025-12-11,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500865,F7001284,3000.00,25,2025-06-25,2026-05-17,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500866,F7001285,5000.00,1,2025-02-28,2026-07-09,NACH,Coastal Bank,Completed,Website
+SIP500867,F7001286,1000.00,1,2026-02-13,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500868,F7001289,10000.00,25,2025-02-24,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500869,F7001292,2000.00,25,2025-04-26,,NACH,Union Co-operative Bank,Active,Branch
+SIP500870,F7001295,2000.00,15,2026-03-02,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP500871,F7001297,2000.00,20,2026-03-01,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500872,F7001298,5000.00,1,2025-05-29,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500873,F7001301,2500.00,5,2026-01-29,,NACH,Coastal Bank,Active,Branch
+SIP500874,F7001303,2500.00,5,2026-02-15,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500875,F7001305,1000.00,20,2025-06-18,2026-07-25,UPI AutoPay,Coastal Bank,Cancelled,Website
+SIP500876,F7001306,2500.00,15,2025-06-14,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500877,F7001308,2000.00,20,2026-01-17,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500878,F7001310,3000.00,15,2026-05-26,,NACH,Metro City Bank,Active,Branch
+SIP500879,F7001311,2000.00,10,2025-04-14,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500880,F7001312,1000.00,5,2025-08-04,,NACH,Northern Trust Bank,Active,Branch
+SIP500881,F7001313,10000.00,25,2025-06-17,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500882,F7001314,5000.00,5,2025-06-10,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500883,F7001318,5000.00,1,2026-04-13,,NACH,Coastal Bank,Active,Mobile App
+SIP500884,F7001321,15000.00,1,2025-01-22,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500885,F7001325,10000.00,1,2025-05-12,2025-10-06,NACH,Harbour Bank,Cancelled,Mobile App
+SIP500886,F7001326,5000.00,20,2026-04-22,,NACH,Union Co-operative Bank,Active,Branch
+SIP500887,F7001328,2500.00,15,2025-05-06,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500888,F7001330,1000.00,1,2025-09-11,,NACH,Coastal Bank,Active,Branch
+SIP500889,F7001332,2500.00,25,2025-06-17,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500890,F7001333,3000.00,25,2025-05-29,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP500891,F7001334,3000.00,15,2026-04-23,,NACH,Metro City Bank,Active,Website
+SIP500892,F7001335,3000.00,5,2025-09-20,,NACH,Metro City Bank,Active,Mobile App
+SIP500893,F7001336,2500.00,15,2026-05-09,,NACH,Harbour Bank,Active,Mobile App
+SIP500894,F7001338,3000.00,5,2025-10-20,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500895,F7001340,2000.00,15,2025-04-08,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500896,F7001341,3000.00,5,2025-03-06,2025-11-02,NACH,Metro City Bank,Completed,Distributor Platform
+SIP500897,F7001344,5000.00,5,2026-04-06,,NACH,Union Co-operative Bank,Active,Website
+SIP500898,F7001345,10000.00,10,2025-10-19,,NACH,Coastal Bank,Active,Mobile App
+SIP500899,F7001346,500.00,25,2025-09-26,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500900,F7001347,1000.00,10,2026-06-02,2026-11-25,NACH,Harbour Bank,Completed,Mobile App
+SIP500901,F7001348,15000.00,10,2026-01-23,,NACH,Northern Trust Bank,Active,Branch
+SIP500902,F7001349,3000.00,1,2026-02-05,,NACH,Coastal Bank,Paused,Distributor Platform
+SIP500903,F7001350,10000.00,20,2026-06-11,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP500904,F7001352,1000.00,20,2025-03-20,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500905,F7001353,2000.00,10,2025-11-12,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500906,F7001357,1000.00,10,2025-06-02,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500907,F7001358,1000.00,5,2025-10-23,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP500908,F7001359,5000.00,25,2026-04-29,2026-11-25,NACH,Metro City Bank,Cancelled,Mobile App
+SIP500909,F7001361,10000.00,25,2026-03-01,,NACH,Coastal Bank,Active,Website
+SIP500910,F7001364,5000.00,10,2026-02-16,,NACH,Harbour Bank,Active,Mobile App
+SIP500911,F7001365,15000.00,1,2025-08-19,,NACH,Metro City Bank,Active,Mobile App
+SIP500912,F7001367,15000.00,20,2025-07-07,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500913,F7001368,5000.00,15,2025-09-20,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500914,F7001369,5000.00,25,2025-12-13,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500915,F7001370,500.00,15,2025-01-25,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500916,F7001371,2000.00,15,2025-06-11,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500917,F7001372,2500.00,1,2025-04-22,2026-06-07,UPI AutoPay,Union Co-operative Bank,Cancelled,Website
+SIP500918,F7001373,2500.00,10,2025-09-16,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500919,F7001374,2500.00,1,2025-11-07,,NACH,Coastal Bank,Active,Mobile App
+SIP500920,F7001375,2500.00,20,2025-03-13,2026-03-17,NACH,Metro City Bank,Cancelled,Website
+SIP500921,F7001376,3000.00,10,2026-06-26,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP500922,F7001377,10000.00,20,2025-11-11,,UPI AutoPay,Metro City Bank,Active,Website
+SIP500923,F7001379,2000.00,25,2026-03-24,,NACH,Coastal Bank,Active,Branch
+SIP500924,F7001380,2500.00,15,2025-07-14,,UPI AutoPay,Coastal Bank,Paused,Distributor Platform
+SIP500925,F7001382,2500.00,25,2026-04-10,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500926,F7001383,1000.00,25,2026-04-13,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500927,F7001387,2500.00,25,2025-09-14,,NACH,Northern Trust Bank,Active,Branch
+SIP500928,F7001388,5000.00,5,2025-08-31,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500929,F7001389,2500.00,5,2025-03-19,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500930,F7001390,5000.00,15,2026-06-01,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500931,F7001391,15000.00,10,2025-02-19,,NACH,Union Co-operative Bank,Active,Website
+SIP500932,F7001393,1000.00,10,2026-06-16,2026-11-25,NACH,Metro City Bank,Cancelled,Distributor Platform
+SIP500933,F7001394,500.00,15,2025-08-29,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500934,F7001396,1000.00,20,2025-12-29,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500935,F7001397,1000.00,5,2025-11-27,2026-04-22,UPI AutoPay,Metro City Bank,Cancelled,Distributor Platform
+SIP500936,F7001400,1000.00,25,2026-02-13,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500937,F7001401,3000.00,1,2025-10-31,2026-09-28,NACH,Coastal Bank,Cancelled,Website
+SIP500938,F7001402,1000.00,5,2026-03-20,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500939,F7001403,10000.00,5,2025-04-13,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500940,F7001405,2000.00,10,2026-07-05,2026-11-25,NACH,Metro City Bank,Cancelled,Distributor Platform
+SIP500941,F7001406,5000.00,15,2025-08-12,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500942,F7001408,1000.00,25,2025-09-04,,UPI AutoPay,Coastal Bank,Paused,Distributor Platform
+SIP500943,F7001409,1000.00,10,2025-06-19,2026-01-09,NACH,Northern Trust Bank,Cancelled,Website
+SIP500944,F7001410,1000.00,1,2025-09-18,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP500945,F7001411,2000.00,5,2025-07-29,2026-05-09,NACH,Harbour Bank,Cancelled,Distributor Platform
+SIP500946,F7001412,2000.00,25,2025-04-03,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500947,F7001413,1000.00,1,2026-05-13,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP500948,F7001415,15000.00,15,2025-02-12,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500949,F7001417,10000.00,5,2025-05-09,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP500950,F7001418,2000.00,15,2026-06-27,2026-11-25,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP500951,F7001419,1000.00,10,2025-01-12,,NACH,Metro City Bank,Active,Branch
+SIP500952,F7001420,1000.00,20,2026-03-28,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500953,F7001422,1000.00,15,2026-05-07,,NACH,Harbour Bank,Active,Mobile App
+SIP500954,F7001423,2000.00,15,2026-03-24,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500955,F7001425,3000.00,20,2025-08-08,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP500956,F7001426,5000.00,1,2026-07-01,,NACH,Coastal Bank,Active,Distributor Platform
+SIP500957,F7001427,2000.00,15,2026-05-20,,NACH,Northern Trust Bank,Active,Website
+SIP500958,F7001429,5000.00,20,2025-01-22,,NACH,Metro City Bank,Active,Branch
+SIP500959,F7001430,2500.00,1,2025-06-27,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500960,F7001431,1000.00,15,2026-02-25,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP500961,F7001432,500.00,15,2026-04-15,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500962,F7001433,10000.00,20,2025-10-24,,NACH,Harbour Bank,Paused,Mobile App
+SIP500963,F7001434,2500.00,5,2026-03-27,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500964,F7001435,2000.00,15,2025-04-05,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500965,F7001436,15000.00,20,2025-02-11,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP500966,F7001437,3000.00,15,2026-02-10,,NACH,Harbour Bank,Paused,Branch
+SIP500967,F7001439,10000.00,5,2025-03-05,,UPI AutoPay,Coastal Bank,Paused,Distributor Platform
+SIP500968,F7001442,2500.00,1,2025-01-07,,NACH,Northern Trust Bank,Active,Mobile App
+SIP500969,F7001443,2500.00,15,2025-08-11,2026-07-30,UPI AutoPay,Harbour Bank,Cancelled,Distributor Platform
+SIP500970,F7001445,2500.00,20,2025-05-01,,NACH,Northern Trust Bank,Paused,Mobile App
+SIP500971,F7001447,500.00,20,2025-08-17,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP500972,F7001449,15000.00,25,2025-12-24,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP500973,F7001450,2000.00,10,2026-02-21,,NACH,Union Co-operative Bank,Active,Website
+SIP500974,F7001451,10000.00,5,2025-08-18,,NACH,Harbour Bank,Active,Website
+SIP500975,F7001453,3000.00,15,2026-03-15,2026-11-25,NACH,Harbour Bank,Cancelled,Distributor Platform
+SIP500976,F7001454,1000.00,25,2026-01-01,,NACH,Metro City Bank,Active,Website
+SIP500977,F7001455,5000.00,10,2025-10-06,,NACH,Northern Trust Bank,Active,Website
+SIP500978,F7001456,15000.00,10,2025-11-02,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500979,F7001457,1000.00,5,2025-02-13,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP500980,F7001458,2500.00,20,2025-08-29,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP500981,F7001459,2000.00,10,2025-12-25,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP500982,F7001460,5000.00,20,2025-01-25,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP500983,F7001463,15000.00,10,2025-10-26,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500984,F7001464,2500.00,5,2025-02-27,2026-06-17,UPI AutoPay,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP500985,F7001465,2000.00,5,2025-02-21,,NACH,Union Co-operative Bank,Active,Website
+SIP500986,F7001466,15000.00,10,2026-01-12,,NACH,Northern Trust Bank,Active,Branch
+SIP500987,F7001467,1000.00,20,2025-04-14,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP500988,F7001468,10000.00,25,2025-06-09,,NACH,Union Co-operative Bank,Active,Website
+SIP500989,F7001470,2500.00,10,2025-07-11,,NACH,Harbour Bank,Active,Distributor Platform
+SIP500990,F7001471,2500.00,5,2026-05-14,,UPI AutoPay,Harbour Bank,Active,Website
+SIP500991,F7001474,2000.00,25,2025-05-19,,UPI AutoPay,Union Co-operative Bank,Paused,Website
+SIP500992,F7001476,2500.00,10,2025-09-17,2026-11-25,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP500993,F7001477,1000.00,15,2026-02-16,,NACH,Harbour Bank,Paused,Mobile App
+SIP500994,F7001479,500.00,10,2025-04-11,,UPI AutoPay,Union Co-operative Bank,Paused,Branch
+SIP500995,F7001482,3000.00,20,2025-09-07,,UPI AutoPay,Coastal Bank,Active,Website
+SIP500996,F7001484,2000.00,25,2026-03-21,,NACH,Harbour Bank,Active,Website
+SIP500997,F7001487,2000.00,10,2025-06-25,,NACH,Harbour Bank,Active,Branch
+SIP500998,F7001488,500.00,15,2025-08-30,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP500999,F7001489,3000.00,20,2025-10-15,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP501000,F7001490,2500.00,1,2025-08-26,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP501001,F7001491,5000.00,1,2025-01-22,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP501002,F7001492,15000.00,5,2025-03-06,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP501003,F7001493,1000.00,10,2026-01-13,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501004,F7001494,10000.00,25,2026-02-07,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501005,F7001495,10000.00,10,2025-07-24,,UPI AutoPay,Metro City Bank,Paused,Distributor Platform
+SIP501006,F7001496,1000.00,15,2026-03-11,,NACH,Northern Trust Bank,Active,Website
+SIP501007,F7001497,5000.00,10,2025-08-05,2026-08-21,UPI AutoPay,Metro City Bank,Cancelled,Distributor Platform
+SIP501008,F7001498,1000.00,15,2026-05-02,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501009,F7001500,1000.00,10,2025-03-29,2026-02-28,NACH,Harbour Bank,Cancelled,Branch
+SIP501010,F7001501,5000.00,15,2025-06-30,2026-04-23,NACH,Northern Trust Bank,Cancelled,Branch
+SIP501011,F7001502,2500.00,25,2025-02-15,2025-07-11,UPI AutoPay,Coastal Bank,Cancelled,Mobile App
+SIP501012,F7001503,10000.00,5,2025-04-25,2026-02-12,UPI AutoPay,Metro City Bank,Cancelled,Distributor Platform
+SIP501013,F7001505,1000.00,20,2025-08-09,,UPI AutoPay,Coastal Bank,Active,Website
+SIP501014,F7001508,5000.00,5,2025-06-04,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501015,F7001509,1000.00,1,2026-01-02,,NACH,Union Co-operative Bank,Active,Branch
+SIP501016,F7001510,2000.00,20,2025-04-01,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501017,F7001512,10000.00,5,2025-03-04,,NACH,Harbour Bank,Active,Distributor Platform
+SIP501018,F7001513,2500.00,1,2025-04-02,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP501019,F7001517,2500.00,25,2026-03-22,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501020,F7001520,1000.00,15,2025-07-24,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501021,F7001521,1000.00,15,2026-02-11,2026-11-25,NACH,Union Co-operative Bank,Cancelled,Website
+SIP501022,F7001524,2500.00,15,2025-07-21,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501023,F7001525,3000.00,25,2026-07-03,2026-11-25,NACH,Coastal Bank,Cancelled,Website
+SIP501024,F7001526,10000.00,1,2025-06-28,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP501025,F7001528,3000.00,15,2025-06-27,,UPI AutoPay,Metro City Bank,Active,Mobile App
+SIP501026,F7001533,1000.00,1,2025-12-26,2026-09-05,UPI AutoPay,Northern Trust Bank,Cancelled,Website
+SIP501027,F7001536,5000.00,25,2025-05-23,2026-08-06,NACH,Union Co-operative Bank,Cancelled,Mobile App
+SIP501028,F7001537,3000.00,10,2026-05-01,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP501029,F7001538,2500.00,1,2025-03-19,2026-11-02,NACH,Harbour Bank,Cancelled,Distributor Platform
+SIP501030,F7001539,15000.00,10,2025-12-14,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP501031,F7001541,15000.00,10,2025-04-17,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP501032,F7001542,1000.00,5,2025-08-03,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP501033,F7001543,500.00,20,2026-01-31,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP501034,F7001547,15000.00,5,2025-06-16,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501035,F7001548,5000.00,1,2026-03-07,2026-11-25,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP501036,F7001549,2500.00,1,2025-10-01,2026-02-15,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP501037,F7001553,10000.00,1,2026-04-18,,NACH,Harbour Bank,Active,Branch
+SIP501038,F7001554,10000.00,1,2025-04-27,,NACH,Coastal Bank,Paused,Distributor Platform
+SIP501039,F7001555,1000.00,1,2025-05-11,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP501040,F7001556,2000.00,15,2026-05-13,,NACH,Coastal Bank,Active,Branch
+SIP501041,F7001557,5000.00,5,2025-04-16,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501042,F7001558,1000.00,25,2026-04-07,,UPI AutoPay,Union Co-operative Bank,Paused,Branch
+SIP501043,F7001559,3000.00,15,2026-01-10,,NACH,Coastal Bank,Active,Mobile App
+SIP501044,F7001560,15000.00,1,2025-12-08,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP501045,F7001561,1000.00,1,2025-11-20,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501046,F7001563,15000.00,5,2025-04-09,,UPI AutoPay,Metro City Bank,Active,Website
+SIP501047,F7001566,10000.00,5,2025-03-26,,UPI AutoPay,Coastal Bank,Active,Website
+SIP501048,F7001568,3000.00,15,2025-03-29,,NACH,Union Co-operative Bank,Active,Website
+SIP501049,F7001572,1000.00,25,2025-11-20,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501050,F7001573,3000.00,1,2025-07-01,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501051,F7001575,2000.00,20,2026-06-28,,NACH,Harbour Bank,Active,Distributor Platform
+SIP501052,F7001576,1000.00,5,2025-11-03,,UPI AutoPay,Northern Trust Bank,Paused,Website
+SIP501053,F7001577,500.00,10,2025-03-18,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501054,F7001580,5000.00,25,2026-01-25,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP501055,F7001581,2000.00,15,2025-10-14,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501056,F7001582,3000.00,20,2025-07-21,,NACH,Northern Trust Bank,Active,Mobile App
+SIP501057,F7001583,15000.00,25,2026-04-19,2026-11-25,NACH,Northern Trust Bank,Completed,Mobile App
+SIP501058,F7001584,15000.00,20,2026-06-08,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501059,F7001585,2500.00,15,2025-08-09,,NACH,Coastal Bank,Active,Website
+SIP501060,F7001588,2000.00,1,2025-07-03,,NACH,Coastal Bank,Active,Branch
+SIP501061,F7001589,5000.00,15,2025-03-25,,NACH,Harbour Bank,Active,Website
+SIP501062,F7001591,1000.00,1,2025-04-22,,NACH,Harbour Bank,Active,Branch
+SIP501063,F7001592,2000.00,20,2026-03-02,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501064,F7001594,10000.00,1,2026-07-08,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501065,F7001595,2000.00,5,2025-01-17,,NACH,Metro City Bank,Active,Mobile App
+SIP501066,F7001596,5000.00,25,2026-01-04,,NACH,Northern Trust Bank,Active,Branch
+SIP501067,F7001597,5000.00,1,2026-06-09,,NACH,Coastal Bank,Active,Branch
+SIP501068,F7001598,10000.00,5,2025-08-28,,NACH,Northern Trust Bank,Active,Website
+SIP501069,F7001599,2000.00,20,2025-03-27,2026-04-22,NACH,Union Co-operative Bank,Completed,Branch
+SIP501070,F7001601,15000.00,5,2025-05-27,,NACH,Coastal Bank,Active,Branch
+SIP501071,F7001602,3000.00,15,2026-05-25,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP501072,F7001603,10000.00,10,2025-09-13,,NACH,Northern Trust Bank,Active,Mobile App
+SIP501073,F7001605,2500.00,20,2025-05-27,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501074,F7001607,5000.00,25,2026-02-24,,NACH,Metro City Bank,Active,Mobile App
+SIP501075,F7001608,2500.00,15,2025-07-05,,NACH,Coastal Bank,Active,Website
+SIP501076,F7001609,2500.00,25,2026-05-29,2026-11-25,UPI AutoPay,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP501077,F7001610,15000.00,5,2025-04-19,,NACH,Harbour Bank,Active,Mobile App
+SIP501078,F7001611,500.00,15,2026-01-30,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501079,F7001612,1000.00,15,2025-12-02,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501080,F7001614,15000.00,5,2026-01-26,2026-11-25,UPI AutoPay,Harbour Bank,Cancelled,Distributor Platform
+SIP501081,F7001615,2000.00,5,2026-03-26,,NACH,Northern Trust Bank,Active,Website
+SIP501082,F7001616,2500.00,15,2025-12-07,,NACH,Harbour Bank,Active,Distributor Platform
+SIP501083,F7001617,15000.00,1,2025-09-13,,UPI AutoPay,Coastal Bank,Active,Website
+SIP501084,F7001621,3000.00,1,2026-06-12,2026-11-25,NACH,Northern Trust Bank,Cancelled,Distributor Platform
+SIP501085,F7001622,1000.00,10,2025-08-10,2026-11-25,UPI AutoPay,Metro City Bank,Cancelled,Distributor Platform
+SIP501086,F7001623,2000.00,20,2026-01-03,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501087,F7001624,1000.00,5,2026-05-07,,NACH,Coastal Bank,Active,Branch
+SIP501088,F7001625,3000.00,20,2025-11-25,2026-11-25,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP501089,F7001626,10000.00,15,2025-05-09,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501090,F7001628,3000.00,1,2026-05-27,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501091,F7001630,3000.00,20,2026-06-20,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501092,F7001631,2000.00,5,2026-05-11,,NACH,Coastal Bank,Active,Branch
+SIP501093,F7001633,15000.00,15,2025-07-12,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP501094,F7001634,3000.00,5,2025-07-13,,NACH,Northern Trust Bank,Active,Website
+SIP501095,F7001636,15000.00,20,2025-02-25,,NACH,Union Co-operative Bank,Active,Website
+SIP501096,F7001637,500.00,1,2026-01-03,,NACH,Northern Trust Bank,Active,Website
+SIP501097,F7001639,3000.00,10,2025-11-02,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP501098,F7001641,5000.00,25,2025-11-06,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP501099,F7001642,15000.00,25,2025-11-13,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP501100,F7001644,15000.00,20,2026-06-24,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501101,F7001645,5000.00,20,2025-12-10,2026-05-05,NACH,Coastal Bank,Cancelled,Distributor Platform
+SIP501102,F7001646,10000.00,15,2026-04-25,2026-11-25,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP501103,F7001648,10000.00,25,2026-01-11,2026-11-25,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP501104,F7001653,2000.00,5,2026-01-15,,NACH,Harbour Bank,Active,Branch
+SIP501105,F7001655,3000.00,15,2026-04-24,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501106,F7001656,10000.00,25,2025-06-20,2026-06-18,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP501107,F7001659,3000.00,10,2025-03-18,,NACH,Harbour Bank,Paused,Mobile App
+SIP501108,F7001660,1000.00,25,2025-09-28,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501109,F7001661,10000.00,10,2025-02-04,,UPI AutoPay,Metro City Bank,Active,Website
+SIP501110,F7001665,1000.00,5,2025-03-17,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP501111,F7001666,10000.00,25,2026-03-04,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP501112,F7001667,10000.00,5,2026-02-12,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP501113,F7001668,15000.00,25,2025-03-18,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501114,F7001669,3000.00,1,2026-02-20,,NACH,Metro City Bank,Paused,Distributor Platform
+SIP501115,F7001670,3000.00,5,2025-02-01,,NACH,Coastal Bank,Active,Branch
+SIP501116,F7001671,5000.00,10,2025-12-19,2026-09-12,NACH,Northern Trust Bank,Cancelled,Website
+SIP501117,F7001672,5000.00,1,2026-06-20,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501118,F7001673,5000.00,1,2026-06-14,,NACH,Union Co-operative Bank,Active,Branch
+SIP501119,F7001675,2000.00,25,2025-08-23,,NACH,Coastal Bank,Active,Mobile App
+SIP501120,F7001677,3000.00,15,2025-09-11,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP501121,F7001678,15000.00,25,2026-01-13,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP501122,F7001680,1000.00,1,2025-07-20,,NACH,Coastal Bank,Paused,Branch
+SIP501123,F7001682,3000.00,5,2026-05-13,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP501124,F7001683,1000.00,5,2025-05-11,,NACH,Union Co-operative Bank,Active,Website
+SIP501125,F7001684,15000.00,5,2025-10-12,,UPI AutoPay,Coastal Bank,Active,Website
+SIP501126,F7001685,5000.00,1,2025-10-24,,NACH,Union Co-operative Bank,Active,Website
+SIP501127,F7001686,15000.00,1,2026-04-15,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP501128,F7001688,10000.00,20,2026-03-02,,NACH,Coastal Bank,Active,Website
+SIP501129,F7001689,2000.00,5,2025-04-22,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP501130,F7001690,500.00,5,2025-11-07,,NACH,Harbour Bank,Active,Branch
+SIP501131,F7001691,3000.00,15,2026-05-11,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP501132,F7001693,2000.00,15,2026-01-12,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP501133,F7001694,3000.00,15,2026-03-16,,NACH,Harbour Bank,Active,Website
+SIP501134,F7001695,2000.00,1,2026-02-25,,NACH,Coastal Bank,Active,Branch
+SIP501135,F7001697,15000.00,25,2025-03-31,2026-07-03,NACH,Coastal Bank,Completed,Website
+SIP501136,F7001698,3000.00,15,2025-11-14,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501137,F7001700,3000.00,25,2025-08-24,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP501138,F7001701,10000.00,10,2026-01-05,2026-08-02,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP501139,F7001702,500.00,1,2026-01-12,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501140,F7001703,1000.00,1,2026-03-31,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP501141,F7001705,3000.00,1,2026-02-09,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501142,F7001707,15000.00,5,2025-02-07,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501143,F7001709,3000.00,5,2025-06-14,,NACH,Northern Trust Bank,Active,Branch
+SIP501144,F7001710,10000.00,10,2025-12-18,,NACH,Metro City Bank,Paused,Mobile App
+SIP501145,F7001711,2000.00,25,2026-02-07,2026-09-02,UPI AutoPay,Coastal Bank,Cancelled,Mobile App
+SIP501146,F7001713,15000.00,20,2026-02-08,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501147,F7001714,15000.00,5,2026-01-01,,UPI AutoPay,Metro City Bank,Active,Website
+SIP501148,F7001715,5000.00,15,2025-04-25,2026-07-21,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP501149,F7001716,1000.00,25,2026-03-30,2026-08-07,NACH,Metro City Bank,Cancelled,Mobile App
+SIP501150,F7001717,15000.00,1,2025-08-01,,NACH,Coastal Bank,Active,Branch
+SIP501151,F7001718,500.00,5,2025-12-20,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP501152,F7001719,1000.00,25,2026-04-02,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501153,F7001720,3000.00,15,2025-08-07,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501154,F7001721,5000.00,20,2025-08-24,,NACH,Metro City Bank,Active,Branch
+SIP501155,F7001722,3000.00,15,2025-04-27,,NACH,Harbour Bank,Active,Mobile App
+SIP501156,F7001723,15000.00,15,2026-05-21,,NACH,Coastal Bank,Active,Branch
+SIP501157,F7001725,15000.00,5,2025-03-01,,NACH,Northern Trust Bank,Paused,Distributor Platform
+SIP501158,F7001729,3000.00,25,2025-02-02,2025-07-21,UPI AutoPay,Metro City Bank,Completed,Website
+SIP501159,F7001730,1000.00,10,2025-04-25,,UPI AutoPay,Metro City Bank,Paused,Website
+SIP501160,F7001731,5000.00,20,2026-03-27,,NACH,Coastal Bank,Active,Mobile App
+SIP501161,F7001733,3000.00,20,2025-05-20,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501162,F7001734,15000.00,20,2026-02-13,,NACH,Coastal Bank,Paused,Website
+SIP501163,F7001735,2000.00,1,2025-05-01,,UPI AutoPay,Union Co-operative Bank,Active,Mobile App
+SIP501164,F7001737,5000.00,15,2026-04-01,,NACH,Metro City Bank,Active,Mobile App
+SIP501165,F7001738,1000.00,25,2025-08-27,,UPI AutoPay,Harbour Bank,Paused,Mobile App
+SIP501166,F7001739,3000.00,1,2025-08-30,,UPI AutoPay,Metro City Bank,Active,Branch
+SIP501167,F7001740,10000.00,15,2025-09-28,,NACH,Metro City Bank,Active,Website
+SIP501168,F7001741,10000.00,1,2025-02-05,2025-09-01,NACH,Northern Trust Bank,Cancelled,Mobile App
+SIP501169,F7001746,3000.00,1,2025-05-07,,NACH,Coastal Bank,Active,Website
+SIP501170,F7001748,1000.00,25,2025-02-18,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501171,F7001750,500.00,1,2026-06-08,2026-11-25,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP501172,F7001752,15000.00,1,2025-06-20,,UPI AutoPay,Metro City Bank,Active,Distributor Platform
+SIP501173,F7001753,2500.00,15,2025-02-09,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501174,F7001754,2000.00,5,2026-01-29,,NACH,Coastal Bank,Active,Mobile App
+SIP501175,F7001757,10000.00,25,2025-05-04,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501176,F7001758,2000.00,15,2026-04-20,,UPI AutoPay,Metro City Bank,Active,Website
+SIP501177,F7001760,500.00,15,2025-06-22,,NACH,Northern Trust Bank,Active,Mobile App
+SIP501178,F7001761,2500.00,5,2025-08-13,2026-01-05,NACH,Metro City Bank,Cancelled,Distributor Platform
+SIP501179,F7001762,2500.00,1,2025-11-19,2026-11-25,UPI AutoPay,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP501180,F7001763,5000.00,25,2026-03-16,2026-11-25,NACH,Harbour Bank,Completed,Branch
+SIP501181,F7001764,5000.00,10,2025-03-27,,UPI AutoPay,Harbour Bank,Active,Distributor Platform
+SIP501182,F7001765,10000.00,1,2026-03-15,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501183,F7001766,15000.00,20,2025-08-11,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501184,F7001767,10000.00,15,2025-09-04,2026-03-15,NACH,Northern Trust Bank,Completed,Branch
+SIP501185,F7001769,3000.00,10,2025-05-27,,UPI AutoPay,Coastal Bank,Active,Website
+SIP501186,F7001771,5000.00,5,2025-05-21,,NACH,Northern Trust Bank,Paused,Distributor Platform
+SIP501187,F7001772,3000.00,25,2025-06-29,2026-11-25,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP501188,F7001773,1000.00,1,2025-12-23,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501189,F7001775,2500.00,10,2025-09-22,2026-08-16,NACH,Harbour Bank,Cancelled,Website
+SIP501190,F7001779,2000.00,10,2025-10-20,2026-11-25,UPI AutoPay,Coastal Bank,Cancelled,Mobile App
+SIP501191,F7001780,5000.00,15,2025-09-10,,NACH,Union Co-operative Bank,Paused,Mobile App
+SIP501192,F7001781,10000.00,15,2025-09-08,,NACH,Coastal Bank,Active,Website
+SIP501193,F7001782,15000.00,20,2025-04-02,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP501194,F7001784,2000.00,20,2026-03-06,2026-11-25,NACH,Coastal Bank,Cancelled,Distributor Platform
+SIP501195,F7001787,3000.00,1,2025-03-11,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501196,F7001791,1000.00,15,2026-04-12,2026-11-25,NACH,Union Co-operative Bank,Cancelled,Mobile App
+SIP501197,F7001793,10000.00,5,2026-07-05,,NACH,Coastal Bank,Active,Mobile App
+SIP501198,F7001794,3000.00,5,2025-04-27,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP501199,F7001796,2000.00,25,2025-12-22,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501200,F7001797,2000.00,10,2025-02-23,2026-05-06,UPI AutoPay,Metro City Bank,Completed,Website
+SIP501201,F7001800,500.00,15,2026-06-18,2026-11-25,UPI AutoPay,Coastal Bank,Completed,Branch
+SIP501202,F7001801,5000.00,1,2025-10-29,,NACH,Coastal Bank,Active,Website
+SIP501203,F7001803,2000.00,25,2026-06-14,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501204,F7001805,1000.00,20,2025-06-17,2026-06-17,UPI AutoPay,Metro City Bank,Cancelled,Website
+SIP501205,F7001806,500.00,20,2025-03-28,2025-08-27,UPI AutoPay,Harbour Bank,Completed,Mobile App
+SIP501206,F7001807,2000.00,20,2026-01-08,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP501207,F7001808,2500.00,15,2025-10-03,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501208,F7001809,2000.00,15,2026-01-29,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501209,F7001811,10000.00,5,2025-09-22,,NACH,Coastal Bank,Active,Website
+SIP501210,F7001812,2000.00,20,2026-04-21,2026-11-25,UPI AutoPay,Coastal Bank,Cancelled,Branch
+SIP501211,F7001814,2500.00,5,2025-09-29,,UPI AutoPay,Coastal Bank,Active,Distributor Platform
+SIP501212,F7001816,15000.00,5,2026-04-21,,NACH,Metro City Bank,Active,Website
+SIP501213,F7001818,2500.00,10,2025-08-23,,NACH,Metro City Bank,Active,Website
+SIP501214,F7001819,15000.00,15,2025-07-17,,NACH,Harbour Bank,Active,Branch
+SIP501215,F7001820,15000.00,5,2025-04-27,2025-11-14,NACH,Northern Trust Bank,Completed,Mobile App
+SIP501216,F7001821,15000.00,15,2025-02-19,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501217,F7001822,1000.00,1,2025-08-04,2026-11-25,NACH,Harbour Bank,Completed,Distributor Platform
+SIP501218,F7001823,3000.00,20,2026-06-17,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501219,F7001825,5000.00,20,2026-03-08,2026-11-25,NACH,Coastal Bank,Completed,Distributor Platform
+SIP501220,F7001828,2000.00,5,2025-11-12,,UPI AutoPay,Northern Trust Bank,Active,Distributor Platform
+SIP501221,F7001831,3000.00,10,2025-05-03,2026-04-25,UPI AutoPay,Coastal Bank,Cancelled,Distributor Platform
+SIP501222,F7001834,2000.00,1,2025-09-14,,UPI AutoPay,Harbour Bank,Active,Branch
+SIP501223,F7001835,1000.00,20,2026-04-30,,NACH,Harbour Bank,Active,Website
+SIP501224,F7001836,10000.00,10,2026-02-10,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP501225,F7001837,3000.00,25,2025-07-23,,NACH,Harbour Bank,Active,Distributor Platform
+SIP501226,F7001838,15000.00,25,2025-02-21,2026-01-25,UPI AutoPay,Northern Trust Bank,Cancelled,Distributor Platform
+SIP501227,F7001842,1000.00,15,2025-12-03,,UPI AutoPay,Coastal Bank,Paused,Distributor Platform
+SIP501228,F7001843,10000.00,10,2025-05-25,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501229,F7001846,15000.00,25,2025-11-21,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501230,F7001847,10000.00,5,2025-02-27,,UPI AutoPay,Union Co-operative Bank,Active,Distributor Platform
+SIP501231,F7001849,10000.00,25,2026-04-19,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501232,F7001850,500.00,5,2025-03-23,,NACH,Coastal Bank,Active,Branch
+SIP501233,F7001851,1000.00,10,2025-06-12,,NACH,Northern Trust Bank,Active,Branch
+SIP501234,F7001854,5000.00,20,2025-05-26,,NACH,Union Co-operative Bank,Active,Distributor Platform
+SIP501235,F7001855,2000.00,20,2025-09-18,2026-11-25,NACH,Metro City Bank,Cancelled,Branch
+SIP501236,F7001856,2000.00,20,2025-02-10,2026-08-10,NACH,Union Co-operative Bank,Cancelled,Distributor Platform
+SIP501237,F7001858,1000.00,1,2026-01-09,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP501238,F7001860,15000.00,5,2025-03-19,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501239,F7001863,1000.00,10,2025-12-19,2026-11-25,NACH,Harbour Bank,Cancelled,Distributor Platform
+SIP501240,F7001864,10000.00,15,2026-05-14,,NACH,Metro City Bank,Paused,Distributor Platform
+SIP501241,F7001865,2000.00,25,2025-05-07,,NACH,Northern Trust Bank,Active,Website
+SIP501242,F7001867,5000.00,20,2026-06-02,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP501243,F7001868,2000.00,20,2025-11-18,,NACH,Union Co-operative Bank,Active,Website
+SIP501244,F7001869,5000.00,25,2025-01-29,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP501245,F7001870,10000.00,15,2026-04-14,,NACH,Coastal Bank,Paused,Branch
+SIP501246,F7001871,5000.00,25,2026-03-07,,NACH,Coastal Bank,Active,Website
+SIP501247,F7001873,1000.00,25,2026-03-07,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP501248,F7001875,1000.00,25,2025-11-21,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501249,F7001877,1000.00,1,2025-02-27,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501250,F7001878,5000.00,25,2026-04-21,,NACH,Metro City Bank,Active,Distributor Platform
+SIP501251,F7001879,2000.00,25,2026-01-07,,NACH,Northern Trust Bank,Active,Distributor Platform
+SIP501252,F7001880,15000.00,1,2025-10-02,,NACH,Northern Trust Bank,Active,Website
+SIP501253,F7001883,5000.00,10,2026-03-28,,UPI AutoPay,Northern Trust Bank,Active,Website
+SIP501254,F7001884,10000.00,1,2026-03-03,,NACH,Coastal Bank,Active,Distributor Platform
+SIP501255,F7001885,10000.00,25,2025-08-02,,UPI AutoPay,Union Co-operative Bank,Active,Branch
+SIP501256,F7001888,15000.00,10,2025-11-25,,NACH,Coastal Bank,Active,Branch
+SIP501257,F7001889,10000.00,10,2025-02-20,2026-04-01,NACH,Harbour Bank,Cancelled,Website
+SIP501258,F7001890,15000.00,10,2026-01-02,,UPI AutoPay,Union Co-operative Bank,Active,Website
+SIP501259,F7001891,3000.00,1,2026-04-14,2026-11-25,NACH,Coastal Bank,Cancelled,Branch
+SIP501260,F7001892,5000.00,10,2026-06-04,,NACH,Metro City Bank,Active,Mobile App
+SIP501261,F7001894,15000.00,5,2025-08-24,,NACH,Northern Trust Bank,Active,Branch
+SIP501262,F7001895,3000.00,20,2026-05-09,,NACH,Union Co-operative Bank,Active,Mobile App
+SIP501263,F7001898,15000.00,1,2025-06-27,,UPI AutoPay,Northern Trust Bank,Active,Mobile App
+SIP501264,F7001900,15000.00,10,2025-05-29,,UPI AutoPay,Harbour Bank,Active,Mobile App
+SIP501265,F7001902,2000.00,5,2025-03-14,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501266,F7001904,2500.00,1,2025-12-21,,NACH,Metro City Bank,Active,Branch
+SIP501267,F7001906,15000.00,15,2025-05-14,2026-06-20,NACH,Metro City Bank,Cancelled,Distributor Platform
+SIP501268,F7001907,5000.00,1,2025-03-22,,NACH,Northern Trust Bank,Active,Branch
+SIP501269,F7001908,2000.00,25,2025-05-16,2025-10-23,UPI AutoPay,Northern Trust Bank,Cancelled,Mobile App
+SIP501270,F7001909,15000.00,20,2025-02-17,,UPI AutoPay,Coastal Bank,Active,Mobile App
+SIP501271,F7001910,10000.00,1,2025-10-14,,UPI AutoPay,Northern Trust Bank,Active,Branch
+SIP501272,F7001912,1000.00,25,2026-06-15,2026-11-25,NACH,Northern Trust Bank,Completed,Mobile App
+SIP501273,F7001913,2500.00,1,2026-06-03,2026-11-25,NACH,Coastal Bank,Completed,Website
+SIP501274,F7001914,10000.00,1,2026-03-12,,NACH,Coastal Bank,Active,Mobile App
+SIP501275,F7001916,500.00,25,2025-09-27,,NACH,Harbour Bank,Active,Mobile App
+SIP501276,F7001917,10000.00,15,2025-10-15,,UPI AutoPay,Coastal Bank,Active,Branch
+SIP501277,F7001919,3000.00,5,2026-01-23,,UPI AutoPay,Harbour Bank,Active,Mobile App
